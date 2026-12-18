@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "La galerie Podgorny présente une exposition d'Ora ïto — Grammatology, Part One"
+description: "La première exposition d’Ora-ïto à la galerie Podgorny, Grammatology, Part One revient sur la grammaire de son langage volumique qui constitue l’essence de…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "June 26, 2024"
 Rubric: "Events · Featured"
 project_tag: "Ora ïto"

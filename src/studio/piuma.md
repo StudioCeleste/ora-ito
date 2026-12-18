@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Piuma"
+description: "Piuma — accessoires, design Ora-ïto pour Arte & Cuoio (2007). Cette collaboration entre Ora-ïto et Arte & Cuoio revêt un caractère intemporel évident par…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Arte & Cuoio"

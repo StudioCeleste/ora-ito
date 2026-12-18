@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Exposition de l'été 2023 au MAMO : Rigobert Nimi — Œuvres in situ"
+description: "Exposition de Rigobert Nimi — Œuvres in situ Ouverture au public le 15 juillet. Du mercredi au dimanche de 11h à 18h. Fermé le lundi et mardi. Entrée…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 10, 2023"
 Rubric: "Events · Featured"
 project_tag: "MAMO"

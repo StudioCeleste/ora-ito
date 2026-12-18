@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Hi Panda"
+description: "Une boutique inédite conçue par Ora-ïto. Ora-ïto a imaginé une architecture automorphique pour incarner la boutique Hi Panda et l’esprit ultra-contemporain…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 18, 2011"
 project_tag: "Studio"
 gallery:

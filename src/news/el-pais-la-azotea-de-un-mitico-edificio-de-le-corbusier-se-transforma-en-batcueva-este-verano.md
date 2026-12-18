@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "EL PAIS — La azotea de un mítico edificio de Le Corbusier se transforma en ‘batcueva’ este verano"
+description: "Hasta finales de agosto, quien visite Marsella en una noche despejada se encontrará con algo extraño en el cielo: una “batseñal” en el edificio proyectado…"
+description_auto: true
 locale: "fr"
 published_date: "18 juillet 2019"
 Rubrique: "Presse"

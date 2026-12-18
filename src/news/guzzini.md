@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Guzzini — Teaser"
+description: "Fidèle à la signature de ce maître de l’art de la table, Ora-ïto réalise une collection d’objets de cuisine « designed to be used (and re-used). »…"
+description_auto: true
 locale: "fr"
 published_date: "6 mars 2012"
 project_tag: "Studio"

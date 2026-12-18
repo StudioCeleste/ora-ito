@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Letter Opener"
+description: "Letter Opener — accessories, designed by Ora-ïto for Christofle (2011). With this collection with a divinatory name, Ora-ïto subtly reconnects with…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Christofle"

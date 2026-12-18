@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Fauteuil UFO"
+description: "Fauteuil UFO — mobilier, design Ora-ïto pour Vondom (2013). La collection est le résultat « d’expériences de mutation génétique » entre les langages…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Vondom"

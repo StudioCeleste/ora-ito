@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "La Chaponne area"
+description: "La Chaponne area — architecture, designed by Ora-ïto for Elior (2012). The building and its surroundings are designed as a single entity. The message…"
+description_auto: true
 locale: "en"
 category: "Architecture"
 brand: "Elior"

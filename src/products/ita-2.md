@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ïta"
+description: "Ïta, gamme Protection — design Ora-ïto. Déclinaison de l’étui Folio Louïse. Motif Padding effet matelassé Design ultra fin Épouse parfaitement les lignes de…"
+description_auto: true
 locale: "fr"
 Gamme: "Protection"
 year: "2015"

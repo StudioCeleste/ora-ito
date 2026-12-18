@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ora ïto chez Moroni Gomma"
+description: "Le polyvalent et iconique designer français Ora-ïto reviens à Milan afin de présenter de nouveaux produits technologiques sous sa propre marque éponyme au…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 22, 2014"
 Rubric: "Events"
 project_tag: "Ora ïto"

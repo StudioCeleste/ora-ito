@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Dune Armchair"
+description: "Dune Armchair — furniture, designed by Ora-ïto for Frighetto (2007). The Dune armchair for the famous Italian publishing house Frighetto takes on an…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Frighetto"

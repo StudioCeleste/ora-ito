@@ -1,6 +1,8 @@
 ---
 layout: project.njk
-title: "Cinéma by Ora ïto x Daniel Buren"
+title: "Cinéma by Ora-ïto x Daniel Buren"
+description: "Cinéma by Ora-ïto x Daniel Buren — architecture, design Ora-ïto pour Pathé (2015). Concept pour les cinémas Gaumont-Pathé intégrant des réalisations de…"
+description_auto: true
 locale: "fr"
 category: "Architecture"
 brand: "Pathé"
@@ -14,5 +16,5 @@ gallery:
 ---
 Concept pour les cinémas Gaumont-Pathé intégrant des réalisations de l'artiste français Daniel Buren.
 
-Design by Ora ïto
+Design by Ora-ïto
 avec <em>Reichen et Roberts architectes urbanistes</em>

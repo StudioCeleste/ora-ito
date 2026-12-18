@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "IFA Berlin 2016 — Gorenje Press Conference: Ora ïto"
+description: "The refreshed Gorenje Ora-ïto collection Next spring, Gorenje and globally renowned French designer Ora-ïto will be continuing their successful…"
+description_auto: true
 locale: "en"
 published_date: "September 28, 2016"
 Rubric: "Events"

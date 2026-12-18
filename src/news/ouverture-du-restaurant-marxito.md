@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Ouverture du restaurant MARXITO"
+description: "Cuisiné par Thierry Marx Designé par Ora-ïto Le talent conjugué de deux grands noms au service d’une streetfood belle, bonne et éthique. C’est un projet…"
+description_auto: true
 locale: "fr"
 published_date: "25 octobre 2018"
 project_tag: "Studio"
@@ -30,7 +32,7 @@ Fidèle à son éthique de recherche de produits sains, favorisant la valorisati
 
 Base de la base, la farine de sarrasin provient du Moulin de la Fatigue, installé en Bretagne depuis 1870 et perpétuant la tradition de la meule de pierre en silex. La farine de blé est produite par le Moulin Bourgeois, entreprise familiale située à 80 km de Paris. Les produits crémiers (beurre fermier, lait, oeufs bio…) arrivent du Cotentin et de la ferme de Viltain à Jouy-en-Josas. Les fruits et légumes sont cultivés par de petits producteurs d’Eure et Loire et la confiture est fournie par l’entreprise artisanale corse Anatra.
 
-Cerise sur le Marxito, les glaces sont l’oeuvre d’Emmanuel Ryon (Meilleur Ouvrier de France Glacier et Champion du Monde Pâtisserie 1999) qui a même conçu une recette exclusive à base de Sarrasin et Fève Tonka.
+Cerise sur le Marxito, les glaces sont l’œuvre d’Emmanuel Ryon (Meilleur Ouvrier de France Glacier et Champion du Monde Pâtisserie 1999) qui a même conçu une recette exclusive à base de Sarrasin et Fève Tonka.
 
 <b>Un design original au service de la convivialité</b>
 

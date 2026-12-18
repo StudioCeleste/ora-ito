@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "La Provence — Marseille : le Mamo transformé en “batcave” par Alex Israel"
+description: "Avant de devenir une grotte et d’accueillir le vrombissement d’une fumante Batmobile, cet espace sombre était le lumineux gymnase de la Cité Radieuse…"
+description_auto: true
 locale: "fr"
 published_date: "8 juillet 2019"
 Rubrique: "Presse"
@@ -15,7 +17,7 @@ gallery:
 <p>Pour compléter l’illusion et le clin d’oeil à l’icône vengeresse, un immense projecteur de la Seconde Guerre Mondiale fait planer, de jour comme de nuit, l’ombre ailée de Batman dans le ciel depuis le toit-terrasse de l’unité d’habitation désormais classée à l’Unesco. Si Alex Israel expose pour la première fois à Marseille, il affirme que c’est aussi la première fois que le fameux “bat-signal” est projeté dans les airs (dans les scènes du <em>Batman</em> de 1989, il s’agirait d’un effet spécial).</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Avec son geste pop, l’Américain qui a l’habitude de détourner des décors de films pour en faire des oeuvres d’art, dit avoir voulu souligner le côté mythique de Marseille : “<em>On raconte que dans les années 60, un homme était tué chaque jour dans la rue, et ce bâtiment en béton me remémore aussi Gotham City</em>“. Le symbole ailé éclairant l’azur depuis 56 mètres de haut, évoque pour Alex Israel, fasciné depuis ses 6 ans par l’univers fantastique de Batman, “<em>l’espoir, l’héroïsme, le courage, l’Amérique, Hollywood, le danger… tant de choses différentes</em>“. Quant au designer Ora Ito, cette septième exposition, n’a pas seulement été pour lui une obsession mais également un vrai défi logistique. “<em>Un miracle</em>“, dit-il, réalisé en moins de deux mois. Ou une folie tout droit sortie de vieux comics.</p>
+<p>Avec son geste pop, l’Américain qui a l’habitude de détourner des décors de films pour en faire des œuvres d’art, dit avoir voulu souligner le côté mythique de Marseille : “<em>On raconte que dans les années 60, un homme était tué chaque jour dans la rue, et ce bâtiment en béton me remémore aussi Gotham City</em>“. Le symbole ailé éclairant l’azur depuis 56 mètres de haut, évoque pour Alex Israel, fasciné depuis ses 6 ans par l’univers fantastique de Batman, “<em>l’espoir, l’héroïsme, le courage, l’Amérique, Hollywood, le danger… tant de choses différentes</em>“. Quant au designer Ora Ito, cette septième exposition, n’a pas seulement été pour lui une obsession mais également un vrai défi logistique. “<em>Un miracle</em>“, dit-il, réalisé en moins de deux mois. Ou une folie tout droit sortie de vieux comics.</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p><strong>Journaliste :</strong> G.G<br/> <strong>Photo :</strong> WE ARE CONTENT(S)</p>

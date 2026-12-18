@@ -1,6 +1,8 @@
 ---
 layout: project.njk
-title: "Lightec  | Ora ïto"
+title: "Lightec Opt3 — monture optique"
+description: "Lightec Opt3 — monture optique, gamme Vision — design Ora-ïto. Une création aérienne ultra confortable. La double ligne continue crée une forme fluide qui…"
+description_auto: true
 locale: "fr"
 Gamme: "Vision"
 year: "2015"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
-title: "Lightec | Ora ïto"
+title: "Lightec Sol1 — sunglasses"
+description: "Lightec Sol1 — sunglasses — design Ora-ïto. Sunglasses combining design, lightness and comfort, thin and structured, equipped with anti-reflective solar…"
+description_auto: true
 locale: "en"
 Range: "Vision"
 year: "2015"

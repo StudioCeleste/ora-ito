@@ -1,0 +1,21 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for p in collections.all %}
+{%- if p.url and not p.data.content_lang and not p.data.seo_canonical and not p.url.startsWith('/admin') and (p.url.endsWith('.html') or p.url.endsWith('/')) %}
+{%- set self = p.url | cleanUrl %}
+{%- set lang = p.data.locale or 'fr' %}
+{%- set other = p.url | altUrl(lang) %}
+  <url>
+    <loc>{{ site.url }}{{ self }}</loc>
+    {%- if other %}
+    <xhtml:link rel="alternate" hreflang="{{ lang }}" href="{{ site.url }}{{ self }}"/>
+    <xhtml:link rel="alternate" hreflang="{{ 'fr' if lang == 'en' else 'en' }}" href="{{ site.url }}{{ other | cleanUrl }}"/>
+    {%- endif %}
+  </url>
+{%- endif %}
+{%- endfor %}
+</urlset>

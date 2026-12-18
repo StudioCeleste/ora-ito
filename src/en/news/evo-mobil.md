@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Evo Mobil"
+description: "Ora-ïto ne rêvait pas d’un énième concept car, mais d’une mutation génétique. Une création insolite ralliant à elle seule plus de 400 ans d’histoire, une…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 17, 2011"
 project_tag: "Studio"
 gallery:

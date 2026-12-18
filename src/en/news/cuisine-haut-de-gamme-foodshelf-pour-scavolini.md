@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Cuisine haut de gamme Foodshelf pour Scavolini"
+description: "Un équilibre parfait de la fonction et de l'esthétique minimaliste dans une collection qui ne manque jamais d'intriguer et de surprendre. Foodshelf est une…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 26, 2015"
 project_tag: "Studio"
 gallery:

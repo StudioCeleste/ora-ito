@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Evolution armchair"
+description: "Evolution armchair — furniture, designed by Ora-ïto for Zanotta (2007). A more than complete armchair, as if we had taken all the options to make it not…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Zanotta"

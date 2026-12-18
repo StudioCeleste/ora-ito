@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "La Provence — Marseille : le Mamo transformé en “batcave” par Alex Israel"
+description: "Avant de devenir une grotte et d’accueillir le vrombissement d’une fumante Batmobile, cet espace sombre était le lumineux gymnase de la Cité Radieuse…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "July 8, 2019"
 Rubric: "Press"
 project_tag: "MAMO"

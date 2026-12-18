@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Alix"
+description: "Alix — design Ora-ïto. A tribute to Le Corbusier's color palette, a nod to MAMO, the art center of the city of Marseille designed by the great architect…"
+description_auto: true
 locale: "en"
 Range: "Protection"
 year: "2013"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Le Monde / Arts — Dan Graham happe le ciel marseillais avant la place Vendôme"
+description: "Par Emmanuelle Jardonnet Chaque été depuis deux ans, le designer Ora-ïto convie un artiste sur le spectaculaire toit-terrasse de la Cité radieuse du…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 17, 2015"
 Rubric: "Press"
 project_tag: "MAMO"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Christofle — Collection Arborescence"
+description: "La prestigieuse maison va ainsi au fil du temps révolutionner le style et les techniques, les modes de production et de diffusion de l’orfèvrerie et des…"
+description_auto: true
 locale: "fr"
 published_date: "15 mars 2013"
 project_tag: "Studio"

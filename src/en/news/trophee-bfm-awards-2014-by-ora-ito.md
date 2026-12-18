@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Trophée BFM Awards 2014 by Ora ïto"
+description: "10ème édition des BFM AWARDS - Palmarès 2014 Lundi 3 novembre s’est tenue la 10ème édition des BFM AWARDS à la salle Pleyel. Devant plus de 1 500 acteurs du…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 21, 2014"
 Rubric: "Events"
 project_tag: "Studio"

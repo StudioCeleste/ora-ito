@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Gorenje equips the Gloucester high-rise building with Ora-ïto."
+description: "Henderson Real Estate Agency Limited (“Henderson Land”) has introduced its latest waterfront residence, ‘The Gloucester’. Characterised by a contemporary…"
+description_auto: true
 locale: "en"
 published_date: "March 20, 2011"
 Rubric: "Events"

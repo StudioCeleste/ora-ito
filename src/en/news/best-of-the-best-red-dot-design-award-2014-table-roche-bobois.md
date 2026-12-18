@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Best of the Best Red Dot Design Award 2014 — Table Roche Bobois"
+description: "Le Red Dot, un des concours de design les plus prestigieux, vient de décerner un prix qui salue la qualité du design de la table Ora-ïto éditée par Roche…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 24, 2014"
 Rubric: "Events"
 project_tag: "Studio"

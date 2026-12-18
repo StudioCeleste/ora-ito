@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Lancement Ora ïto — Mobility"
+description: "Aujourd’hui, Ora-ïto lance Ora-ïto Mobility, un véritable écosystème autour de la mobilité. Une gamme complète exposée au salon Maison & Objet, jusqu’au 10…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 1, 2013"
 Rubric: "Events"
 project_tag: "Ora ïto"

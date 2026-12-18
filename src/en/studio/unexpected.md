@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Unexpected"
+description: "Unexpected — accessories, designed by Ora-ïto for Mandarina duck (2012). Attentive, contemporary, functional and original, UNEXPECTED is inspired by the…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Mandarina duck"

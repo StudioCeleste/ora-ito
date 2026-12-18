@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Vogue — Inside the Opening of Alex Israel’s Batman Exhibition in Marseille"
+description: "With his much-anticipated collaboration with Rimowa launching June 13 (the brand’s signature aluminum suitcase revamped in a color palette inspired by the…"
+description_auto: true
 locale: "en"
 published_date: "July 8, 2019"
 Rubric: "Press"

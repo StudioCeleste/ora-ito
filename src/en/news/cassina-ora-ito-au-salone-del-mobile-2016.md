@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Cassina & Ora ïto au Salone del Mobile 2016"
+description: "Du 12 au 17 avril, rejoignez-nous sur le stand Cassina pour découvrir la première collaboration entre la marque emblématique Cassina et le designer Ora-ïto.…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 5, 2016"
 Rubric: "Events"
 project_tag: "Studio"

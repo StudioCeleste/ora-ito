@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Square pocket tray"
+description: "Square pocket tray — tableware, designed by Ora-ïto for Christofle (2011). With this collection with a divinatory name, Ora-ïto subtly reconnects with…"
+description_auto: true
 locale: "en"
 category: "Tableware"
 brand: "Christofle"

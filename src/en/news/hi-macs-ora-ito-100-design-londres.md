@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "HI-MACS® + Ora-ïto — 100% Design Londres"
+description: "Puisant son inspiration de la « Simplexité », ou l’art de donner à un objet aux fonctions complexes une apparente simplicité, le designer iconoclaste…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 23, 2010"
 Rubric: "Events"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Cinéma Plan de Campagne"
+description: "Cinéma Plan de Campagne — architecture, design Ora-ïto pour Adidas (2014). Après le succès du cinéma Parisien de Beaugrenelle, Gaumont-Pathé confie le…"
+description_auto: true
 locale: "fr"
 category: "Architecture"
 brand: "Adidas"
@@ -22,4 +24,4 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/08/PlanDeCampagne_11_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/08/PlanDeCampagne_12_1960x1120.jpg"
 ---
-Après le succès du cinéma Parisien de Beaugrenelle, Gaumont-Pathé confie le design du cinéma de Marseille Plan de Campagne à Ora ïto.
+Après le succès du cinéma Parisien de Beaugrenelle, Gaumont-Pathé confie le design du cinéma de Marseille Plan de Campagne à Ora-ïto.

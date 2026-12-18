@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Mobilier « Arborescence » — Christofle"
+description: "Le célèbre designer iconoclaste Ora-ïto poursuit sa collaboration avec Christofle et réitère son attachement à l’orfèvre en signant de nouvelles créations…"
+description_auto: true
 locale: "fr"
 published_date: "22 janvier 2013"
 project_tag: "Studio"

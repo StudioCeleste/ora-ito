@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Exposition de Daniel Buren au MAMO — Défini Fini Infini, Travaux in situ"
+description: "DÉFINI, FINI, INFINI exposition composée d’un ensemble de 7 œuvres monumentales inédites, expose, questionne et transforme la perception du mythique…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "June 17, 2014"
 Rubric: "Press"
 project_tag: "MAMO"

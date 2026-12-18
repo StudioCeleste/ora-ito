@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Motion"
+description: "Motion — furniture, designed by Ora-ïto for Dunlopillo (2012). The module that does it all. Easy chair to adjust, store and therefore move. By creating a…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Dunlopillo"
@@ -20,4 +22,4 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/03/Dunlopillo_4_2000x1125.jpg"
 ---
 <p style="text-align: justify;">The module that does it all. Easy chair to adjust, store and therefore move.</p>
-<p style="text-align: justify;">By creating a line of “new generation” seats for Dunlopillo, Ora-Ito wanted to invent a modular and easy-to-use collection: sofa, lounge, pouf, convertible devoid of any complex handling. From small to large interiors, models that suit all lifestyles.</p>
+<p style="text-align: justify;">By creating a line of “new generation” seats for Dunlopillo, Ora-ïto wanted to invent a modular and easy-to-use collection: sofa, lounge, pouf, convertible devoid of any complex handling. From small to large interiors, models that suit all lifestyles.</p>

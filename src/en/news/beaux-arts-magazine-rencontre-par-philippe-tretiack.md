@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Beaux-arts Magazine — Rencontre par Philippe Trétiack"
+description: "En short et en sueur, il cavale. Il serre les mains, il ouvre des portes, il cherche des clefs. Ora-ïto est du genre dynamo. Plus il court plus il recharge.…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 28, 2012"
 Rubric: "Press"
 project_tag: "MAMO"

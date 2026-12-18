@@ -28,7 +28,7 @@ layout: base.njk
   {% if gallery and gallery.length > 0 %}
   <div class="gal reveal">
     {% for img in gallery %}
-    <figure><img alt="{{ title }}" loading="lazy" decoding="async" src="{{ img }}"/></figure>
+    <figure><img alt="{{ title }}{% if brand %}, {{ brand }}{% endif %} — {{ 'design by' if locale == 'en' else 'design' }} Ora-ïto{% if loop.length > 1 %} ({{ loop.index }}/{{ loop.length }}){% endif %}" loading="lazy" decoding="async" src="{{ img }}"/></figure>
     {% endfor %}
   </div>
   {% endif %}

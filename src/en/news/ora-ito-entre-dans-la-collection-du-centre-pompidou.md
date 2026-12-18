@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ora ïto entre dans la collection du Centre Pompidou !"
+description: "Six pièces emblématiques Ora-ïto entrent dans la collection permanente du Centre Pompidou à l’initiative de Marie-Ange Brayer, conservatrice design et…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 13, 2016"
 Rubric: "Events"
 project_tag: "Studio"

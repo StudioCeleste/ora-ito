@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Nikeames"
+description: "Nikeames — accessories, designed by Ora-ïto for Nike (2018). Ora-ïto pays homage to the couple of American designers with the “Nikeames” shoe design. The…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Nike"
@@ -10,7 +12,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2021/10/Nikeames_01_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2021/10/Nikeames_03_1960x1120.jpg"
 ---
-Ora ïto pays homage to the couple of American designers with the “Nikeames” shoe design.
+Ora-ïto pays homage to the couple of American designers with the “Nikeames” shoe design.
 
 The wooden sections designed to wrap around the shoe are inspired by the molded plywood shell of the Eames Lounge 670 armchair, designed for Herman Miller in 1956.
 

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Gïotto"
+description: "Gïotto, gamme Audio — design Ora-ïto. Le casque Gïotto se caractérise par sa silhouette volontairement architecturée. A son échelle, il fait écho aux…"
+description_auto: true
 locale: "fr"
 Gamme: "Audio"
 year: "2013"
@@ -38,7 +40,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2013/08/giotto_cable_field982.png"
   - "https://www.ora-ito.com/wp-content/uploads/2013/08/giotto_side_field982.png"
 ---
-<p class="lede">Le casque Gïotto se caractérise par sa silhouette volontairement architecturée. A son échelle, il fait écho aux créations du studio Ora ïto. Pièce phare de la collection, Gïotto mixe des parties usinées en métal à un gainage de tissu. Rencontre  tactile qui signe l’influence du design mobilier. Petit plus : un jack d’accueil permet de partager sa musique avec ses amis.</p>
+<p class="lede">Le casque Gïotto se caractérise par sa silhouette volontairement architecturée. A son échelle, il fait écho aux créations du studio Ora-ïto. Pièce phare de la collection, Gïotto mixe des parties usinées en métal à un gainage de tissu. Rencontre  tactile qui signe l’influence du design mobilier. Petit plus : un jack d’accueil permet de partager sa musique avec ses amis.</p>
 <div class="desc"><ul>
 <li>Qualité sonore supérieure</li>
 <li>Serre tête ajustable/réglable</li>

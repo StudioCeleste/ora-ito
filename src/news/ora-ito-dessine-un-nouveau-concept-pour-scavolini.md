@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Ora ïto dessine un nouveau concept pour Scavolini"
+description: "Pour Scavolini, leader européen de la cuisine, Ora-ïto a dessiné un nouveau concept d’espace ouvert sur le salon. Comme un jeu de Lego fonctionnel, inspiré…"
+description_auto: true
 locale: "fr"
 published_date: "24 mars 2012"
 project_tag: "Studio"

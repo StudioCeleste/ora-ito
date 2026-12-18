@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "WALLPAPER* — Ora ïto expresses his design language in an artistic alphabet he calls Grammatology"
+description: "Abstraction and functionalism inform two exhibitions from the maverick multidisciplinary French designer Ora-ïto at St-Paul de Vence and Marseille. BY…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "30 juillet 2024"
 Rubrique: "Featured · Presse"
 project_tag: "Ora ïto"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Couteau Alain Delon « Le Samouraï »."
+description: "Aujourd’hui, sur l’initiative de la Forge de Laguiole, le regard de l'acteur Alain Delon a croisé celui d’un des designers les plus brillants de sa…"
+description_auto: true
 locale: "fr"
 published_date: "9 septembre 2011"
 Rubrique: "Événements"

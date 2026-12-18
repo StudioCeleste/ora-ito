@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "One Line LED"
+description: "One Line LED — lighting, designed by Ora-ïto for Artemide (2007). Table lamp, range extension of the One line series. It uses the new LED source which emits…"
+description_auto: true
 locale: "en"
 category: "Lighting"
 brand: "Artemide"

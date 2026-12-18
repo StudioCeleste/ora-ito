@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "One Line Tavolo"
+description: "One Line Tavolo — lighting, designed by Ora-ïto for Artemide (2005). Table lamp, range extension of the One line series. It uses the new LED source which…"
+description_auto: true
 locale: "en"
 category: "Lighting"
 brand: "Artemide"

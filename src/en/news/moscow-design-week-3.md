@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Moscow Design Week — Evo-mobil"
+description: "Pour la Design Week de Moscou, Ora-ïto présente pour la première fois dans le monde entier sa nouvelle création EVO-MOBIL."
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 14, 2010"
 Rubric: "Events"
 project_tag: "Studio"

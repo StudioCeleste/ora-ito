@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "LA PROVENCE — Marseille : découvrez le visage du nouveau métro"
+description: "Les nostalgiques pourront encore profiter du métro orange quelque temps. Livrées à l'hiver 2022 les nouvelles rames commenceront à circuler en 2024. La…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 5, 2021"
 Rubric: "Press"
 project_tag: "Studio"

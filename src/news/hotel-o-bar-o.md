@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Hôtel O — Bar O"
+description: "Au coeur du célèbre quartier des Halles, à proximité du Louvre et de la Seine, découvrez l’Hôtel Odyssey, conçu par Ora-ïto et son équipe. L’Hôtel Odyssey…"
+description_auto: true
 locale: "fr"
 published_date: "28 novembre 2012"
 gallery:

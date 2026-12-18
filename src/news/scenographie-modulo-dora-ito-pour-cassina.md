@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Scénographie « Modulo » d'Ora Ito pour Cassina"
+description: "Du 2 au 6 juin 2015 à l’occasion du festival D’Days, le showroom de Cassina Paris présente la scénographie ‘Modulo’, un hommage de Ora-ïto à Le Corbusier.…"
+description_auto: true
 locale: "fr"
 published_date: "5 juin 2015"
 Rubrique: "Événements"

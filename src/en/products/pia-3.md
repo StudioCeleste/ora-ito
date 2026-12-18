@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Pïa"
+description: "Pïa — design Ora-ïto. Two curved headphones with perfect symmetry, two cables merging to form a single line. An ergonomic remote control that twists…"
+description_auto: true
 locale: "en"
 Range: "Audio"
 year: "2013"

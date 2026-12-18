@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Louise"
+description: "Louise — design Ora-ïto. The patterns used on the protective cases (Organic, Padding) are inspired by Ora-ïto's architecture, its furniture, its hotel room…"
+description_auto: true
 locale: "en"
 Range: "Protection"
 year: "2013"
@@ -75,7 +77,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2013/10/LOUISE-organic-GS4_0025_Calqu0-CUIR-noir.png"
   - "https://www.ora-ito.com/wp-content/uploads/2013/10/LOUISE-organic-GS4_0053_Calqu0-CUIR-noir.png"
 ---
-<p class="lede">The patterns used on the protective cases (Organic, Padding) are inspired by Ora ïto's architecture, its furniture, its hotel room wall coverings, etc. The variety of materials used gives the collection a transgenerational aspect. The particular care given to the finishes places these high-tech products in the range of the best pieces of contemporary design.</p>
+<p class="lede">The patterns used on the protective cases (Organic, Padding) are inspired by Ora-ïto's architecture, its furniture, its hotel room wall coverings, etc. The variety of materials used gives the collection a transgenerational aspect. The particular care given to the finishes places these high-tech products in the range of the best pieces of contemporary design.</p>
 <div class="desc"><ul>
 <li>Organic quilted effect pattern</li>
 <li>Ultra-thin design and optimal protection</li>

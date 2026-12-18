@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "PORT Magazine — Finding Simplexity with Ora Ito and Cassina"
+description: "French designer Ora-ïto’s new chair for Italian high-end furniture brand Cassina has been a long time coming. As the first furniture brand that Ito was ever…"
+description_auto: true
 locale: "en"
 published_date: "April 25, 2016"
 Rubric: "Press"

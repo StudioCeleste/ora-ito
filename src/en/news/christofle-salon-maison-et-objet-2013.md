@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Christofle — Salon Maison et Objet 2013"
+description: "Symbole de luxe et d’élégance grâce à l’argent, sa matière fondatrice, Christofle n’a eu de cesse, depuis sa création au milieu du XIXème siècle, d’innover…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 14, 2013"
 Rubric: "Events"
 project_tag: "Studio"

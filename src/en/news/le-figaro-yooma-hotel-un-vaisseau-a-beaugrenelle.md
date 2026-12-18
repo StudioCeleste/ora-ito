@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Le Figaro — Yooma hôtel, un vaisseau à Beaugrenelle"
+description: "Entre l'ancien Nikko et les tours du quai de Grenelle, le nouvel hôtel joue sur les codes de la modernité et de la fonctionnalité. Dans un quartier dénué de…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "December 2, 2017"
 Rubric: "Press"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "UFO"
+description: "Ora-ïto a naturellement imaginé d’autres modules pour se joindre au projet initial. Une continuité de l’imagination qui permet de multiplier les actions et…"
+description_auto: true
 locale: "fr"
 published_date: "4 juillet 2011"
 project_tag: "Studio"

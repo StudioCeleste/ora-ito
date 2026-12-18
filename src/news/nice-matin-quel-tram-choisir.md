@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Nice Matin — Quel tram choisir ?"
+description: "Nice lui sourit. Et pas pour la première fois : le designer marseillais Ora-ïto connaît par cœur la capitale azuréenne. Lui qui y puise tellement de bons…"
+description_auto: true
 locale: "fr"
 published_date: "8 décembre 2015"
 Rubrique: "Presse"

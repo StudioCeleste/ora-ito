@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Ora ïto remporte trois Red Dot Design Awards"
+description: "Après avoir reçu trois IF Design Awards en janvier pour les casques Gïotto, Ayrtön et le chargeur Mïcha, c’est la consécration pour Ora-ïto, de nouveau…"
+description_auto: true
 locale: "fr"
 published_date: "23 avril 2014"
 Rubrique: "Événements"

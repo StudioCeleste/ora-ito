@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Dune sofa"
+description: "Dune sofa — furniture, designed by Ora-ïto for Frighetto (2007). Modular sofa in various elements: right and left modules in different sizes, corners…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Frighetto"

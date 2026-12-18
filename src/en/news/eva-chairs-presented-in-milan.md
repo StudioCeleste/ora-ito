@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Eva Chairs presented in Milan"
+description: "Nous sommes désolés, ce texte est seulement disponible en anglais. Vous pouvez nous contacter directement pour toutes informations supplémentaires. — Studio…"
+description_auto: true
 locale: "en"
 published_date: "May 3, 2013"
 Rubric: "Events"

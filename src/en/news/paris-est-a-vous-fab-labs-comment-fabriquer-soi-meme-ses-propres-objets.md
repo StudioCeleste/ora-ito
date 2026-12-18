@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Paris est à vous ! Fab Labs : Comment fabriquer soi-même ses propres objets ?"
+description: "La création d'objets à l'aide des Fab Labs a été le sujet abordé par : Arthur de Grave, rédacteur en chef à Ouishare, Ora-ïto, designer, Samuel N. Bernier…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 23, 2014"
 Rubric: "Press"
 project_tag: "Studio"

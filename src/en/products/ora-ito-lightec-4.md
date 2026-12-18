@@ -1,6 +1,8 @@
 ---
 layout: project.njk
-title: "Lightec | Ora ïto"
+title: "Lightec Opt4 — optical frame"
+description: "Lightec Opt4 — optical frame — design Ora-ïto. An ultra comfortable airy creation. The double continuous line creates a fluid shape that reinvents luxury…"
+description_auto: true
 locale: "en"
 Range: "Vision"
 year: "2015"

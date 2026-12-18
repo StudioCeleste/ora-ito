@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "REGIA — Ora-ïto & Bompard collaborate on the new collection"
+description: "Inspired by his early success in virtual fashion accessories, Ora-ïto has collaborated with the Maison Bompard design team, resulting in a co-signed…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "21 septembre 2023"
 Rubrique: "Presse"
 project_tag: "Studio"

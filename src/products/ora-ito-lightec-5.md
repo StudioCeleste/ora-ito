@@ -1,6 +1,8 @@
 ---
 layout: project.njk
-title: "Lightec  | Ora ïto"
+title: "Lightec Sol1 — lunettes de soleil"
+description: "Lightec Sol1 — lunettes de soleil, gamme Vision — design Ora-ïto. Des solaires alliant design, légèreté et confort, fines et structurées, munies de verres…"
+description_auto: true
 locale: "fr"
 Gamme: "Vision"
 year: "2015"

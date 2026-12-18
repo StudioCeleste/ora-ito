@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Flying high in style : Sabena technics & Ora-ïto unveil Aero System"
+description: "For Sabena technics, Ora-ïto imagined an innovative and conceptual approach for aircraft interior design: ‘‘Line follows function’’. The concept, based on…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "21 juin 2011"
 Rubrique: "Événements"
 project_tag: "Studio"

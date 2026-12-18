@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "ELLE — Ora-ïto x Bompard, la collaboration singulière"
+description: "La rencontre entre le cachemire idyllique et le design révolutionnaire donne naissance à un feu d’artifices de styles. D’un côté, il y a le designer…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 20, 2023"
 Rubric: "Featured · Press"
 project_tag: "Studio"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Exposition de l'été 2021 au MAMO : Zevs — Oïkos Logos"
+description: "Ora-ïto et le MAMO présentent Oïkos Logos, une exposition personnelle de l’artiste Zevs, du 23 juin au 19 septembre 2021. Déployé sur le toit de la Cité…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "June 23, 2021"
 Rubric: "Events · Featured"
 project_tag: "MAMO"

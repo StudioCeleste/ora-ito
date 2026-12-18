@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "One Line Étau"
+description: "One Line Étau — luminaire, design Ora-ïto pour Artemide (2007). Cette version «One Line Étau» propose un système d’ancrage à étau permettant de disposer de…"
+description_auto: true
 locale: "fr"
 category: "Luminaire"
 brand: "Artemide"

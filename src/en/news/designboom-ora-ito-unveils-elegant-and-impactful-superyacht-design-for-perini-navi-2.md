@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "DESIGNBOOM — Ora Ito unveils 'elegant and impactful' superyacht design for Perini Navi"
+description: "Marking the french designer’s first foray into boat design, Ora-ïto shares images of a new superyacht designed for Perini Navi. Measuring 56m (183.73ft) in…"
+description_auto: true
 locale: "en"
 published_date: "May 27, 2020"
 Rubric: "Press"

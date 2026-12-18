@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Wallpaper* — Ora-ïto and Thierry Marx do Japanese street food the Parisian way"
+description: "It was in Tokyo that the French chef Thierry Marx came upon a machine for making dorayaki – Japanese pancakes filled with red bean paste – and had a vision…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "22 novembre 2018"
 Rubrique: "Presse"
 project_tag: "Studio"

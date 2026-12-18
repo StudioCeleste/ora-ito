@@ -1,10 +1,12 @@
 ---
 layout: project.njk
-title: "Ayrtön"
+title: "Casque audio Ayrtön"
+description: "Casque audio Ayrtön — technologie, design Ora-ïto (2014). Voir la collection Dessiné comme un pictogramme de casque audio, le casque Ayrtön se prête à…"
+description_auto: true
 locale: "fr"
 category: "Technologie"
-brand: "Ora ïto"
-collection: "Ora ïto"
+brand: "Ora-ïto"
+collection: "Ora-ïto"
 year: "2014"
 gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/04/Ayrton_Final_2_1960x1120.jpg"

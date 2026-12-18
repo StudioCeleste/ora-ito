@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Reebok Sculpture"
+description: "Reebok Sculpture — prototype, designed by Ora-ïto for Hi-Macs (2011). Never mind the upper of Reebok’s RealFlex shoe for Ora-ïto, the interest lies all in…"
+description_auto: true
 locale: "en"
 category: "Prototype"
 brand: "Hi-Macs"

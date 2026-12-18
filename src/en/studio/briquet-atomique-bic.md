@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Bic Atomic Lighter"
+description: "Bic Atomic Lighter — accessories, designed by Ora-ïto for Virtual Products (1999). The first atomic energy lighter. Battery composed of synthetic electron…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Virtual Products"

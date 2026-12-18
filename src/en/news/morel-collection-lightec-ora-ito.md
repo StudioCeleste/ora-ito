@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Collection Lightec | Ora ïto pour Morel"
+description: "Lightec & Ora-ïto : Complémentarité parfaite Lightec est un concentré de légèreté et de technologie pour un confort immédiat : le cadre est idéal pour que…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 6, 2015"
 project_tag: "Ora ïto"
 gallery:

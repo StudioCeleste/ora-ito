@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ayrtön"
+description: "Ayrtön, gamme Audio — design Ora-ïto. Dessiné comme un pictogramme de casque audio, le casque Ayrtön se prête à toutes les personnalisations. Ses couleurs…"
+description_auto: true
 locale: "fr"
 Gamme: "Audio"
 year: "2013"

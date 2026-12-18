@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Vogue Italie — West meets east at Hotel O, Ellen von Unwerth, Lella Scalia"
+description: "Nous sommes désolés, ce texte est seulement disponible en anglais. Vous pouvez nous contacter directement pour toutes informations supplémentaires. — Studio…"
+description_auto: true
 locale: "en"
 published_date: "February 8, 2013"
 Rubric: "Press"

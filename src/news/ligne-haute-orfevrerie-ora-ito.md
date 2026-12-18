@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Ligne haute orfèvrerie — Ora-ïto"
+description: "Pour cette seconde collaboration, Ora-ïto a imaginé cinq créations aux influences minérales. Le coupe-papier a quelque chose de primitif et rappelle un…"
+description_auto: true
 locale: "fr"
 published_date: "15 septembre 2011"
 project_tag: "Studio"

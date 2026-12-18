@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Moscow Design Week 2012"
+description: "Ora-ïto is going to visit Moscow once more so as to prepare something special for MDW again. This year, the designer will present the project Café…"
+description_auto: true
 locale: "en"
 published_date: "October 9, 2012"
 Rubric: "Events"

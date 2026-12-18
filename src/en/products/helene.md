@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Helene"
+description: "Helene — design Ora-ïto. Variation of the Folio Louïse case. Padding pattern or Organic quilted effect Ultra-thin design and optimal protection Microfiber…"
+description_auto: true
 locale: "en"
 Range: "Protection"
 year: "2013"

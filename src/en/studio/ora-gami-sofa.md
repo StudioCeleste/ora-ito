@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ora-Gami sofa"
+description: "Ora-Gami sofa — furniture, designed by Ora-ïto for Steiner (2010). Marked by the incidence of the inclinations of the backrest and its armrests, the…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Steiner"

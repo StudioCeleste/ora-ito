@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "WALLPAPER* — Ora ïto transforms the Renault 17 into a futuristic yet retro-tinged vision"
+description: "By Jonathan Bell Published September 8, 2024 The R17 electric restomod x Ora-ïto is the fourth in Renault's series of designer-led reimaginings of iconic…"
+description_auto: true
 locale: "en"
 published_date: "October 30, 2024"
 Rubric: "Featured · Press"

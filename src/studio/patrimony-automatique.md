@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Patrimony automatique"
+description: "Patrimony automatique — bijouterie, design Ora-ïto pour Vacheron Constantin (2024). Patrimony automatique : une édition limitée née d’une longue…"
+description_auto: true
 locale: "fr"
 category: "Bijouterie"
 brand: "Vacheron Constantin"
@@ -15,9 +17,9 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2024/10/Vacheron-Constantin_01_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2024/10/Vacheron-Constantin_00_1960x1120.jpg"
 ---
-<b>Patrimony automatique : une édition limitée née d’une longue collaboration avec Ora ïto.</b>
+<b>Patrimony automatique : une édition limitée née d’une longue collaboration avec Ora-ïto.</b>
 
-Inspirée d’un modèle de 1957, la collection Patrimony lancée en 2004 rend hommage à la grande tradition horlogère, cachant derrière sa sobriété une conception complexe. La célébration des 20 ans de la collection s’achève avec une nouvelle référence automatique limitée à 100 exemplaires, fruit de la collaboration avec le designer Ora ïto.
+Inspirée d’un modèle de 1957, la collection Patrimony lancée en 2004 rend hommage à la grande tradition horlogère, cachant derrière sa sobriété une conception complexe. La célébration des 20 ans de la collection s’achève avec une nouvelle référence automatique limitée à 100 exemplaires, fruit de la collaboration avec le designer Ora-ïto.
 
 <b>Une esthétique minimaliste ancrée dans les années 1950</b>
 
@@ -32,14 +34,14 @@ Cette apparente simplicité de la forme exige une grande qualité d’exécution
 A la sobriété esthétique – un exercice de style paradoxalement complexe – répond  une mécanique de haute horlogerie. La Maison conçoit plusieurs mouvements ultra-plats, simples ou à complicationtels le calibre 1731 à remontage manuel et à répétition minutes et le calibre 1120 automatique à quantième perpétuel de respectivement 3,90 mm et 4,05 mm d’épaisseur.  Tous les modèles de la collection sont cadencés par des mouvements mécaniques allant des affichages à trois aiguilles aux complications nobles, en passant par les déclinaisons avec affichages spéciaux tels que date et jour rétrogrades.
 
 <b>Le fruit d’une longue collaboration</b>
-<p class="feat-p">''Un bon design n'a pas été créé pour être jeté après une période d'utilisation, il est conçu autour de l'essentiel pour le rendre éternel''. Ora ïto</p>
-Les univers esthétiques de Patrimony et d’Ora Ïto sont faits pour se conjuguer. Visage de la collection depuis 2019 dans le cadre de la campagne « One of Not Many », le designer français est un admirateur de longue date de la collection Patrimony, qui incarne en horlogerie son concept de « Simplexité ».
+<p class="feat-p">''Un bon design n'a pas été créé pour être jeté après une période d'utilisation, il est conçu autour de l'essentiel pour le rendre éternel''. Ora-ïto</p>
+Les univers esthétiques de Patrimony et d’Ora-ïto sont faits pour se conjuguer. Visage de la collection depuis 2019 dans le cadre de la campagne « One of Not Many », le designer français est un admirateur de longue date de la collection Patrimony, qui incarne en horlogerie son concept de « Simplexité ».
 
-Néologisme combinant deux notions a priori antinomiques, simplicité et complexité, il consiste en l’art de proposer une réponse simple à une problématique compliquée, d’offrir une apparence simple à un objet qui incorpore une complexité invisible. De l’architecture au mobilier en passant par la parfumerie, la téléphonie et les transports publics, Ora ïto s’illustre à travers une réinvention permanente et un design qui tend à l’essentiel. La nouveauté Patrimony automatique est en l’illustration horlogère.
+Néologisme combinant deux notions a priori antinomiques, simplicité et complexité, il consiste en l’art de proposer une réponse simple à une problématique compliquée, d’offrir une apparence simple à un objet qui incorpore une complexité invisible. De l’architecture au mobilier en passant par la parfumerie, la téléphonie et les transports publics, Ora-ïto s’illustre à travers une réinvention permanente et un design qui tend à l’essentiel. La nouveauté Patrimony automatique est en l’illustration horlogère.
 
 <b>Une pièce signature</b>
 
-Sobre, essentielle, intemporelle, la nouvelle Patrimony automatique célèbre la simplicité apparente qui caractérise la collection. Édition limitée à 100 pièces, elle dispose d’un boîtier de 40mm en or jaune qui s’ouvre sur un cadran doré, ton sur ton, orné d’une infinité de cercles concentriques accrochant la lumière. D’une grande épure visuelle, cette géométrie circulaire, qui se déploie comme une onde, fait écho à la surface bombée du cadran. Passionné d’astronomie, Ora ïto explique que « ce mouvement circulaire de lumière renvoie aux Perles de Baily, phénomène spectaculaire qui accompagne une éclipse de soleil par la lune ». La dominante d’or jaune s’exprime avec force : sur les index en applique, sur la minuterie perlée et sur les aiguilles légèrement courbées qui épousent le galbe du cadran. Cette multitude de détails confère une touche rétro au modèle, à l’image de la date qui se détache discrètement à 6h dans un guichet ton sur ton ou du logo Vacheron Constantin placé sous la glace saphir en décalque métallisée.
+Sobre, essentielle, intemporelle, la nouvelle Patrimony automatique célèbre la simplicité apparente qui caractérise la collection. Édition limitée à 100 pièces, elle dispose d’un boîtier de 40mm en or jaune qui s’ouvre sur un cadran doré, ton sur ton, orné d’une infinité de cercles concentriques accrochant la lumière. D’une grande épure visuelle, cette géométrie circulaire, qui se déploie comme une onde, fait écho à la surface bombée du cadran. Passionné d’astronomie, Ora-ïto explique que « ce mouvement circulaire de lumière renvoie aux Perles de Baily, phénomène spectaculaire qui accompagne une éclipse de soleil par la lune ». La dominante d’or jaune s’exprime avec force : sur les index en applique, sur la minuterie perlée et sur les aiguilles légèrement courbées qui épousent le galbe du cadran. Cette multitude de détails confère une touche rétro au modèle, à l’image de la date qui se détache discrètement à 6h dans un guichet ton sur ton ou du logo Vacheron Constantin placé sous la glace saphir en décalque métallisée.
 
 Au verso, la glace saphir dévoile le calibre manufacture automatique 2450 à heures, minutes, secondes et date aux finitions de haute horlogerie avec, notamment, perlage sur la platine, côtes de Genève sur les ponts et masse oscillante en or ajourée sur une croix de Malte. La pièce se prolonge sur un bracelet en cuir de veau bordeaux ponctué de formes rectangulaires adoucies qui renforcent le caractère vintage de la montre et contrastent avec la géométrie circulaire du boîtier et du cadran.
 

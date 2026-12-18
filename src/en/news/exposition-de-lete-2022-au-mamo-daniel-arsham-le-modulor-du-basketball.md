@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Exposition de l'été 2022 au MAMO : Daniel Arsham — Le Modulor du Basketball"
+description: "Nb : La version Française du texte sera disponible très prochainement. New York based artist Daniel Arsham is known for concepts which explore history and…"
+description_auto: true
 locale: "en"
 published_date: "June 29, 2022"
 Rubric: "Events · Featured"

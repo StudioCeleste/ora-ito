@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Sculpture"
+description: "Sculpture — prototype, designed by Ora-ïto for Hi-Macs (2010). Drawing its inspiration from “Simplexity” or the art of giving an object with complex…"
+description_auto: true
 locale: "en"
 category: "Prototype"
 brand: "Hi-Macs"

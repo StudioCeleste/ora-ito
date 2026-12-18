@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "LE POINT — Renault, un mythe réinventé"
+description: "Renault, un mythe réinventé La marque au losange continue à revisiter son passé. Alors que sa R5 « rétrofuturiste » et désormais électrique s'apprête à…"
+description_auto: true
 locale: "fr"
 published_date: "26 septembre 2024"
 Rubrique: "Presse"

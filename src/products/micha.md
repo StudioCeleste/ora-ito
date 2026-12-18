@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Mïcha"
+description: "Mïcha, gamme Charge — design Ora-ïto. Ultra compacts et flexibles les chargeurs s’adaptent à toutes les prises et à tous les intérieurs. Leur câble rappelle…"
+description_auto: true
 locale: "fr"
 Gamme: "Charge"
 year: "2013"

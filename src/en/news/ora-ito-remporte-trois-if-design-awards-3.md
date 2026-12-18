@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ora ïto remporte trois IF Design Awards"
+description: "Fort de ses collaborations avec des marques prestigieuses, Ora-ïto, designer protéiforme et vibrionnant, crée sa marque éponyme. Il investit tout un…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 4, 2014"
 Rubric: "Events"
 project_tag: "Ora ïto"

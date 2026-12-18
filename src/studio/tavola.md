@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Tavola"
+description: "Tavola — mobilier, design Ora-ïto pour Zeritalia (2009). La table basse Tavola pour Zeritalia crée une illusion d’optique époustouflante grâce à une…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Zeritalia"

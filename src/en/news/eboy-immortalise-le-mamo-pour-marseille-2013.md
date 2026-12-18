@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "eBoy immortalise le MAMO pour Marseille 2013"
+description: "Des incontournables : la \"Bonne Mère\", la \"Maison du Fada\", ou l'Olympique de Marseille, le Palais Longchamp, la Major, le troquet du coin, terrasses…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "December 14, 2012"
 Rubric: "Events"
 project_tag: "MAMO"

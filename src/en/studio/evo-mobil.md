@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Evo Mobile"
+description: "Evo Mobile — prototype, designed by Ora-ïto for Citroën (2010). Ora-ïto did not dream of yet another concept car but of a genetic mutation. An unusual…"
+description_auto: true
 locale: "en"
 category: "Prototype"
 brand: "Citroën"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Tapis d'extérieur UFO"
+description: "Tapis d'extérieur UFO — mobilier, design Ora-ïto pour Vondom (2013). La collection est le résultat « d’expériences de mutation génétique » entre les…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Vondom"

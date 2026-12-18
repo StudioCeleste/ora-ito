@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Raphaël"
+description: "Raphaël, gamme Charge — design Ora-ïto. Le câble USB Raphaël est un câble de charge et de synchronisation par port USB. Assorti au chargeur secteur Mïcha et…"
+description_auto: true
 locale: "fr"
 Gamme: "Charge"
 year: "2013"

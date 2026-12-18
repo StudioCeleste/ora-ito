@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Arborescence — Christofle"
+description: "On retrouve les codes de l’univers formel bien défini d’Ora-ïto : courbe et contre-courbe, rigueur et linéarité, ainsi que la ligne brisée qui signe…"
+description_auto: true
 locale: "fr"
 published_date: "17 avril 2011"
 project_tag: "Studio"

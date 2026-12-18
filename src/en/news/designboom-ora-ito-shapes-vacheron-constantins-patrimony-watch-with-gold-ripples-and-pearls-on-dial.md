@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "DESIGNBOOM — Ora ïto shapes vacheron constantin’s patrimony watch with gold ripples and ‘pearls’ on dial"
+description: "Ora-ïto’s Vacheron Constantin watch revives 1950s aesthetics. Ora-ïto returns with a recent Vacheron Constantin timepiece design under the Patrimony…"
+description_auto: true
 locale: "en"
 published_date: "October 30, 2024"
 Rubric: "Featured · Press"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Le Point — Un OVNI nommé Ora-ïto"
+description: "Du tram de Nice à un hôtel à Paris, sa signature figure là où on ne l'attendait pas. Quand Ora-ïto énumère ses plus fraîches collaborations, l'inventaire…"
+description_auto: true
 locale: "fr"
 published_date: "1 mai 2016"
 Rubrique: "Presse"

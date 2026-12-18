@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Vitrine Pucci — Colette"
+description: "Pour célébrer l’univers Ora-ïto, l’emblématique concept-store de la rue Saint Honoré, Colette, lui rend hommage en lui dédiant ses vitrines. Dès lors, le…"
+description_auto: true
 locale: "fr"
 published_date: "30 août 2010"
 Rubrique: "Événements"
@@ -12,7 +14,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/03/Colette_Pucci_3_2000x1125.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/03/Colette_Pucci_2_2000x1125.jpg"
 ---
-Pour célébrer l’univers Ora-ïto , l’emblématique concept-store de la rue Saint Honoré, Colette, lui rend hommage en lui dédiant ses vitrines. Dès lors, le designer prend le parti d’y présenter ses dernières créations pour Christofle et Steiner et positionne le parfum Miss Pucci comme point central et fil rouge de cette exposition éphémère :
+Pour célébrer l’univers Ora-ïto, l’emblématique concept-store de la rue Saint Honoré, Colette, lui rend hommage en lui dédiant ses vitrines. Dès lors, le designer prend le parti d’y présenter ses dernières créations pour Christofle et Steiner et positionne le parfum Miss Pucci comme point central et fil rouge de cette exposition éphémère :
 
 « J’ai rêvé d'un parfum qui soit une ode à la singularité de la Maison Pucci. J’ai rêvé de projeter son ADN dans une nouvelle ère ».
 

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Concrete LCDA lance une nouvelle collection Panbeton avec Ora ïto"
+description: "Concrete LCDA est devenu en quelques années une entreprise reconnue pour ses innovations dans le béton pour l’architecture d’intérieur. Afin de développer…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "May 13, 2016"
 project_tag: "Studio"
 gallery:

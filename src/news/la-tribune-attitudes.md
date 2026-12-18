@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "La Tribune / Attitudes n°111 — Rencontre à thèmes avec Ora ïto"
+description: "MOBILITY, PREMIÈRE COLLECTION Ora-ïto : Cette collection, c’est le démarrage de la marque Ora-ïto ; une marque transversale, à l’image du design ; avec sa…"
+description_auto: true
 locale: "fr"
 published_date: "9 décembre 2014"
 Rubrique: "Presse"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "UFO — nouvelle création d'Ora ïto pour Vondom"
+description: "La collection est le résultat \"d'expériences de mutation génétique\" entre les langages emblématiques des pagodes et des OVNIs. UFO est caractérisé par…"
+description_auto: true
 locale: "fr"
 published_date: "28 juillet 2013"
 project_tag: "Studio"

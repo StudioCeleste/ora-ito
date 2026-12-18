@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Patrimony automatique : une édition limitée née d’une longue collaboration avec Ora ïto."
+description: "Patrimony automatique : une édition limitée née d’une longue collaboration avec Ora-ïto. Inspirée d’un modèle de 1957, la collection Patrimony lancée en…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 18, 2024"
 Rubric: "Featured"
 project_tag: "Studio"

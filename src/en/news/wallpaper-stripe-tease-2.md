@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Wallpaper* — Stripe Tease"
+description: "Five years in the making, French property developer Pierre Beckerich’s model of full hotel service layered over Airbnb-type accommodation is finally opening…"
+description_auto: true
 locale: "en"
 published_date: "December 2, 2017"
 Rubric: "Press"

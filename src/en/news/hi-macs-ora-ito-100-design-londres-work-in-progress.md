@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "HI-MACS® + Ora-ïto — 100% Design Londres — Work in Progress"
+description: "Behind the scenes of the HI-MACS® × Ora-ïto stand being prepared for 100% Design in London, September 2010."
+description_auto: true
 locale: "en"
 published_date: "September 20, 2010"
 Rubric: "Events"
@@ -15,4 +17,4 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/03/Hi-Macs_9_2000x1125.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/03/Hi-Macs_10_2000x1125.jpg"
 ---
-<p><em>Pas de contenu.</em></p>
+<p style="text-align: justify;">Behind the scenes of the HI-MACS® × Ora-ïto stand being prepared for 100% Design in London, September 2010.</p>

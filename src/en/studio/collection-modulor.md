@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Modulor Collection"
+description: "Modulor Collection — accessories, designed by Ora-ïto for Bompard (2023). Ora-ïto / Bompard, more than an association Between Bompard, the referent of…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Bompard"

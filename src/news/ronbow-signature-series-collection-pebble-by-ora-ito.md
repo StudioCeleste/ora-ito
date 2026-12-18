@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Ronbow Signature Series — Collection Pebble by Ora ïto"
+description: "La collection Pebble est définie par ce qu'Ora-ïto appelle \"Simplexité\", le mélange entre la simplicité de la forme et de la complexité de la fonction. La…"
+description_auto: true
 locale: "fr"
 published_date: "27 mai 2015"
 project_tag: "Studio"

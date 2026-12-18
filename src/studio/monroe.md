@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Monroe"
+description: "Monroe — luminaire, design Ora-ïto pour Artemide (2007). Monroe est une lampe de table, en acier et fibre de verre, qui grâce aux deux pivots situés sur la…"
+description_auto: true
 locale: "fr"
 category: "Luminaire"
 brand: "Artemide"

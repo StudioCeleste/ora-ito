@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Collection Modulor"
+description: "Collection Modulor — accessoires, design Ora-ïto pour Bompard (2023). Ora-ïto / Bompard, plus qu’une association Entre Bompard le référent du cachemire et…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Bompard"

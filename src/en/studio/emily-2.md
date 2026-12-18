@@ -1,10 +1,12 @@
 ---
 layout: project.njk
 title: "Emily"
+description: "Emily — technology, designed by Ora-ïto (2014). View the collection Designed from materials used in interior architecture, the portable Bluetooth speaker…"
+description_auto: true
 locale: "en"
 category: "Technology"
-brand: "Ora ïto"
-collection: "Ora ïto"
+brand: "Ora-ïto"
+collection: "Ora-ïto"
 year: "2014"
 gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/04/Emily_Final_3_1960x1120.jpg"

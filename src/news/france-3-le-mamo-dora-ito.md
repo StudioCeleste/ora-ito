@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "France 3 — Le MAMO d'Ora ïto"
+description: "Né à Marseille en 1977, Ora-ïto de son vrai nom Ito Morabito, fils du designer joailler Pascal Morabito, commence sa carrière à la fin des années 90. En…"
+description_auto: true
 locale: "fr"
 published_date: "11 juillet 2013"
 Rubrique: "Presse"

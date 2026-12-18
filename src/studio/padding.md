@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Padding"
+description: "Padding — accessoires, design Ora-ïto pour Mandarina duck (2012). Avec un clin d’oeil à l’univers de l’ameublement pour s’inspirer de ses techniques…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Mandarina duck"

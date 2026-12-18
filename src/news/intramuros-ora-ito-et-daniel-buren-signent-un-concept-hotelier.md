@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Intramuros — Ora Ito et Daniel Buren signent un concept hôtelier"
+description: "Dans le 15ème arrondissement de Paris, en front de Seine, l’esplanade Beaugrenelle, cette dalle des années 70, plantée d’une vingtaine de tours, avait le…"
+description_auto: true
 locale: "fr"
 published_date: "22 octobre 2017"
 Rubrique: "Presse"

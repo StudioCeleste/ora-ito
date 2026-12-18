@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Micha"
+description: "Micha — design Ora-ïto. Ultra compact and flexible, the chargers adapt to all sockets and all interiors. Their cable is reminiscent of those of designer…"
+description_auto: true
 locale: "en"
 Range: "Charge"
 year: "2013"

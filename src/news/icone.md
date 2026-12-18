@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Iconik"
+description: "Pure Edition Ora-ïto imagine pour la série 2010, un habillage épuré, soulignant les contours de la silhouette « long neck ». Pour la première fois, la…"
+description_auto: true
 locale: "fr"
 published_date: "17 avril 2010"
 project_tag: "Studio"

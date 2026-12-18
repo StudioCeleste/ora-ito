@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "UFO armchair"
+description: "UFO armchair — furniture, designed by Ora-ïto for Vondom (2013). The collection is the result of “genetic mutation experiments” between the iconic languages…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Vondom"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Couture Connection — Madame Figaro"
+description: "Design sensuel. Quand l'ambitieux Ora-ïto se lance dans la haute technologie, il ne se contente pas d'imaginer un simple casque audio. Il conçoit une…"
+description_auto: true
 locale: "fr"
 published_date: "14 février 2014"
 Rubrique: "Presse"

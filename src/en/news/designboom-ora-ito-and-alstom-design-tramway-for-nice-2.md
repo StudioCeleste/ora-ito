@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Designboom — Ora ïto and Alstom design tramway for Nice"
+description: "Designer Ora-ïto and Alstom unveiled the tram layout that will fill the streets of Nice, France as voted by its inhabitants. The collaboration resulted in…"
+description_auto: true
 locale: "en"
 published_date: "February 1, 2016"
 Rubric: "Press"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ora ïto Chevalier dans l'Ordre des Arts et des Lettres"
+description: "Jeudi 24 mars 2011, Frédéric Mitterrand a fait Ora-ïto, Chevalier dans l’Ordre des Arts et des Lettres. À la veille de son 34ème anniversaire, l’artiste à…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "March 25, 2011"
 Rubric: "Events"
 project_tag: "Studio"

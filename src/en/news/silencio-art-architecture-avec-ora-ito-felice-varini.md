@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Silencio – Art & Architecture avec Ora Ito & Felice Varini"
+description: "Silencio – Art & Architecture avec Ora Ito & Felice Varini: Ora-ïto news, December 20, 2016. Conversation animée par Marion Vignal au Silencio"
+description_auto: true
 locale: "en"
 published_date: "December 20, 2016"
 Rubric: "Events"

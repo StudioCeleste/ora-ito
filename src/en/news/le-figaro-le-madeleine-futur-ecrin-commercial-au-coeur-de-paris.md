@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Le Figaro — Le Madeleine, futur écrin commercial au cœur de Paris"
+description: "Les travaux ont commencé il y a un peu plus d'un an. Et ne s'achèveront pas avant la fin du printemps. Il faut dire que le chantier était ambitieux…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "January 30, 2013"
 project_tag: "Studio"
 gallery:

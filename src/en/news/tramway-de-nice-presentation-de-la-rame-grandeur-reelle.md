@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Tramway de Nice — Présentation de la rame grandeur réelle"
+description: "Rappel sur le choix du design ocre Souhaitant associer l’ensemble des habitants de la Métropole au choix du design des rames de la nouvelle ligne de…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 10, 2016"
 Rubric: "Events"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Retrouvez la collection Ora ïto à la Fnac et sur fnac.com"
+description: "La collection complète d’accessoires high-tech connectés et novateurs est maintenant disponible sur notre page dédiée Fnac.com ainsi que de nombreux…"
+description_auto: true
 locale: "fr"
 published_date: "15 septembre 2014"
 Rubrique: "Événements"

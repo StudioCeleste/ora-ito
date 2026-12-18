@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Teö"
+description: "Teö — design Ora-ïto. The Teö cigarette lighter charger, supplied with Caröl double USB cable, allows you to charge 2 devices simultaneously in your car.…"
+description_auto: true
 locale: "en"
 Range: "Charge"
 year: "2013"

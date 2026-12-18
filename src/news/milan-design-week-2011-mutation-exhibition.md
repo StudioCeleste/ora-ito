@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Milan Design Week 2011 — Mutation Exhibition"
+description: "On the edge of the hypothesis and contemporary art, Ora-ïto presents hybrid objects associated to the research and innovation department of the dynastic…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "20 avril 2011"
 Rubrique: "Événements"
 project_tag: "Studio"

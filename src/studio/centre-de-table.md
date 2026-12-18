@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Centre de table en corian blanc"
+description: "Centre de table en corian blanc — art de la table, design Ora-ïto pour Christofle (2011). Avec cette collection au nom divinatoire, Ora-ïto renoue…"
+description_auto: true
 locale: "fr"
 category: "Art de la table"
 brand: "Christofle"

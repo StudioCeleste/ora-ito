@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Exposition de l'été 2021 au MAMO : Zevs — Oïkos Logos"
+description: "Ora-ïto et le MAMO présentent Oïkos Logos, une exposition personnelle de l’artiste Zevs, du 23 juin au 19 septembre 2021. Déployé sur le toit de la Cité…"
+description_auto: true
 locale: "fr"
 published_date: "23 juin 2021"
 Rubrique: "Événements · Featured"
@@ -42,7 +44,7 @@ L’exposition présente ensuite la série des Septic Paintings, une composition
 </div>
 <div>
 
-La troisième série, intitulée Evolution, présente huit toiles inspirées des oeuvres de David Hockney, A Bigger Splash de 1967 et des Nymphéas de Claude Monet. À travers huit représentations d’une même villa californienne, l’artiste dénonce une économie consumériste, alimentée par les énergies fossiles et nous invite à réfléchir au rôle de l’homme dans la surexploitation des ressources de la planète.
+La troisième série, intitulée Evolution, présente huit toiles inspirées des œuvres de David Hockney, A Bigger Splash de 1967 et des Nymphéas de Claude Monet. À travers huit représentations d’une même villa californienne, l’artiste dénonce une économie consumériste, alimentée par les énergies fossiles et nous invite à réfléchir au rôle de l’homme dans la surexploitation des ressources de la planète.
 
 </div>
 <div>
@@ -57,12 +59,12 @@ Au centre de l’espace, la sculpture Manpower est réalisée d’après le Modu
 </div>
 <div>
 
-Point d’orgue de cette exposition, Zevs crée son propre paratonnerre avec la sculpture Labitation en cuivre, bronze et cristal. Instrument prométhéen permettant à l’homme de ravir l’éclair aux cieux, cette sculpture érectile conduit symboliquement l’électricité dans l’oeuvre de Le Corbusier.
+Point d’orgue de cette exposition, Zevs crée son propre paratonnerre avec la sculpture Labitation en cuivre, bronze et cristal. Instrument prométhéen permettant à l’homme de ravir l’éclair aux cieux, cette sculpture érectile conduit symboliquement l’électricité dans l’œuvre de Le Corbusier.
 
 </div>
 <div>
 <b>MAMO NFT STORE</b>
-En transformant le concept de boutique de musée en projet Work in progress, Zevs anticipe la « tokenisation » du monde en détournant les logos des entreprises. Leur identité visuelle se fond dans ce nouvel acronyme : NFT. Brodés ou imprimés sur des produits manufacturés, ces crypto logos liquidés deviennent la marque et le processus qui constituent la nature même de ses NFT. Ici, chaque élément du magasin est la partie d’un tout. Physique ou digital, chaque objet est un fragment de l’oeuvre finale qui s’achèvera à l’épuisement des stocks.
+En transformant le concept de boutique de musée en projet Work in progress, Zevs anticipe la « tokenisation » du monde en détournant les logos des entreprises. Leur identité visuelle se fond dans ce nouvel acronyme : NFT. Brodés ou imprimés sur des produits manufacturés, ces crypto logos liquidés deviennent la marque et le processus qui constituent la nature même de ses NFT. Ici, chaque élément du magasin est la partie d’un tout. Physique ou digital, chaque objet est un fragment de l’œuvre finale qui s’achèvera à l’épuisement des stocks.
 
 </div>
 <div>

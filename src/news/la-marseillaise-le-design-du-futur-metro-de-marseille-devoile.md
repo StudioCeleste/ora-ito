@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "LA MARSEILLAISE — Le design du futur métro de Marseille dévoilé"
+description: "La Métropole vient de rendre public le visage du métro qui sera entièrement automatisé. Les premières rames seront livrées début 2023. Dans son jus depuis…"
+description_auto: true
 locale: "fr"
 published_date: "5 février 2021"
 Rubrique: "Featured · Presse"

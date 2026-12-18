@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Table Roche Bobois"
+description: "Le leader mondial de l’édition et de la distribution sélective de meubles présente, en exclusivité, une collection complète, signée Ora-ïto : table haute…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 1, 2012"
 project_tag: "Studio"
 gallery:

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Designboom — Ico chair by Ora ïto for Cassina"
+description: "The ‘ico’ chair by Ora-ïto for cassina which was presented at milan design week 2016, contains a curved wooden frame with sharp graphic cutouts inserted…"
+description_auto: true
 locale: "en"
 published_date: "April 1, 2016"
 Rubric: "Press"

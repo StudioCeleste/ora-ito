@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Ora ïto Mobility au salon Maison et Objet"
+description: "Ora-ïto, un designer devenu un label Fort de ses collaborations avec des marques prestigieuses, Ora-ïto designer protéiforme et vibrionnant, fait un pas de…"
+description_auto: true
 locale: "fr"
 published_date: "9 septembre 2013"
 Rubrique: "Événements"

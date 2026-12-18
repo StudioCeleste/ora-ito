@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Huby"
+description: "Huby — technologie, design Ora-ïto pour LaCie (2008). Un design unique. Alliant avec talent forme et fonction, le LaCie Huby se distingue autant par son…"
+description_auto: true
 locale: "fr"
 category: "Technologie"
 brand: "LaCie"

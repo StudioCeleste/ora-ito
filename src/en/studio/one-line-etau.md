@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "One Line Vise"
+description: "One Line Vise — lighting, designed by Ora-ïto for Artemide (2007). This “One Line Vice” version offers a vice anchoring system allowing more space on the…"
+description_auto: true
 locale: "en"
 category: "Lighting"
 brand: "Artemide"

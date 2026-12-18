@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "La galerie Podgorny présente une exposition d'Ora ïto — Grammatology, Part One"
+description: "La première exposition d’Ora-ïto à la galerie Podgorny, Grammatology, Part One revient sur la grammaire de son langage volumique qui constitue l’essence de…"
+description_auto: true
 locale: "fr"
 published_date: "26 juin 2024"
 Rubrique: "Événements · Featured"
@@ -16,7 +18,7 @@ gallery:
 ---
 <b>La première exposition d’Ora ïto à la galerie Podgorny, Grammatology, Part One revient sur la grammaire de son langage volumique qui constitue l’essence de sa pratique.</b>
 
-Ligne, cercle, carré, rectangle… Les oeuvres d’Ora ïto sont composées des formes géométriques les plus élémentaires. Constituées de plaques d’aluminium noires ou colorées, fixées sur une base composite blanche, elles déclinent, élément par élément, son vocabulaire formel. Leur sobriété minérale et géométrique, leur monochromie vive renvoient tant à une pureté moderne qu’à un détournement pop qui sont les deux visages de l’univers visuel d’Ora ïto.
+Ligne, cercle, carré, rectangle… Les œuvres d’Ora ïto sont composées des formes géométriques les plus élémentaires. Constituées de plaques d’aluminium noires ou colorées, fixées sur une base composite blanche, elles déclinent, élément par élément, son vocabulaire formel. Leur sobriété minérale et géométrique, leur monochromie vive renvoient tant à une pureté moderne qu’à un détournement pop qui sont les deux visages de l’univers visuel d’Ora ïto.
 
 Ces formes sans fonction, pour détourner le <em>« Form follows function »</em> des modernistes, avec leurs rondeurs minimalistes et leurs lignes claires, sont des silhouettes qui évoquent aussi bien des interfaces numériques que matérielles.
 <p class="feat-p">À travers ce corpus, Ora ïto révèle au spectateur l’alphabet qui fonde son langage, qu’il exprime depuis 25 ans à travers le design industriel et l’architecture.</p>
@@ -27,7 +29,7 @@ L’exposition témoigne d’une nouvelle ère où les frontières entre design,
 <em>Texte de Emmanuelle Luciani</em>
 <b>Hors-les-murs au Lavoir de<span class="Apple-converted-space"> </span></b><b>Saint-Paul de Vence</b>
 
-Le Lavoir de Saint-Paul de Vence fut construit en 1850 et se situe à l’entrée du village entre la Place du Jeu de Boules et la Colombe d’Or. À une époque où les maisons ne possèdent pas d’eau courante, il aura toute son utilité tant pour les lavandières que pour les locaux comme un lieu privilégié de rencontres. Les trois oeuvres d’Ora ïto dans le Lavoir rappellent sa fonction initiale par le biais de leur forme ronde et leurs teintes bleues en dégradé. Leur rondeur renvoie à la sensualité et à une sorte de rêverie où l’eau devient l’héroïne de la douceur et de la pureté. D’ailleurs, dans l’Antiquité, l’eau a toujours été utilisée pour purifier les êtres humains, rajeunir leur forme et créer une ouverture dans leur état émotionnel.
+Le Lavoir de Saint-Paul de Vence fut construit en 1850 et se situe à l’entrée du village entre la Place du Jeu de Boules et la Colombe d’Or. À une époque où les maisons ne possèdent pas d’eau courante, il aura toute son utilité tant pour les lavandières que pour les locaux comme un lieu privilégié de rencontres. Les trois œuvres d’Ora ïto dans le Lavoir rappellent sa fonction initiale par le biais de leur forme ronde et leurs teintes bleues en dégradé. Leur rondeur renvoie à la sensualité et à une sorte de rêverie où l’eau devient l’héroïne de la douceur et de la pureté. D’ailleurs, dans l’Antiquité, l’eau a toujours été utilisée pour purifier les êtres humains, rajeunir leur forme et créer une ouverture dans leur état émotionnel.
 
 À travers cette ouverture, Ora ïto anime les eaux de l’âme par sa pureté fluide. Ses œuvres deviennent des unificateurs et renouent les liens entre l’espace intime de la galerie Podgorny qui se trouve en face du Lavoir historique et l’espace public du village, où les habitants et les visiteurs interagissent quotidiennement. Avec la subtilité et l’imagination d’un rêveur ou d’un poète, Ora ïto va de la surface de l’eau à la surface de la terre et réinvente les composantes de l’eau et lui-même tel un créateur de prédilection.<span class="Apple-converted-space"> </span>
 <em>Texte de Anastasia Mitrogogou</em>

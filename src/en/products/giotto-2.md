@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Giotto"
+description: "Giotto — design Ora-ïto. The Gïotto helmet is characterized by its deliberately structured silhouette. On its scale, it echoes the creations of the Ora-ïto…"
+description_auto: true
 locale: "en"
 Range: "Audio"
 year: "2013"
@@ -38,7 +40,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2013/08/giotto_cable_field982.png"
   - "https://www.ora-ito.com/wp-content/uploads/2013/08/giotto_side_field982.png"
 ---
-<p class="lede">The Gïotto helmet is characterized by its deliberately structured silhouette. On its scale, it echoes the creations of the Ora ïto studio. A flagship piece of the collection, Gïotto mixes machined metal parts with a fabric covering. A tactile encounter that highlights the influence of furniture design. Little extra: a docking jack allows you to share your music with your friends.</p>
+<p class="lede">The Gïotto helmet is characterized by its deliberately structured silhouette. On its scale, it echoes the creations of the Ora-ïto studio. A flagship piece of the collection, Gïotto mixes machined metal parts with a fabric covering. A tactile encounter that highlights the influence of furniture design. Little extra: a docking jack allows you to share your music with your friends.</p>
 <div class="desc"><ul>
 <li>Superior sound quality</li>
 <li>Adjustable/adjustable headband</li>

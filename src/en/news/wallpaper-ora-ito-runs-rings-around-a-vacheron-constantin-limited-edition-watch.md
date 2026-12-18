@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "WALLPAPER* — Ora ïto runs rings around a Vacheron Constantin limited-edition watch"
+description: "By Hannah Silver The Vacheron Constantin Patrimony Yellow Gold Limited Edition watch epitomises the French designer's clean style. For Vacheron Constantin…"
+description_auto: true
 locale: "en"
 published_date: "October 30, 2024"
 Rubric: "Featured · Press"

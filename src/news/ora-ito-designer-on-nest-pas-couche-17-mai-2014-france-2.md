@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "France 2 / On n'est pas couché — Ora-ïto, designer"
+description: "Sur le plateau, Laurent Ruquier accueille François Bayrou, maire de Pau et président du Mouvement démocrate, Christine Clerc, qui publie «Tout est fichu !…"
+description_auto: true
 locale: "fr"
 published_date: "17 mai 2014"
 Rubrique: "Presse"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Paris Match — Batman à la « Maison du fada »"
+description: "Chaque été, Ora-ïto invite un artiste à réaliser une œuvre monumentale sur la terrasse de la Cité radieuse, où il a créé un centre d’art en plein ciel, le…"
+description_auto: true
 locale: "fr"
 published_date: "8 juillet 2019"
 Rubrique: "Presse"

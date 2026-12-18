@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "L'OFFICIEL — Découvrez Modulor, la première collection d'Ora Ito pour Eric Bompard"
+description: "Par Thibault Mortier Rencontre au sommet au MAMO, le centre d’art créé par Ora-ïto sur le toit de la Cité Radieuse à Marseille. Carolyn Randolfi la…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 20, 2023"
 Rubric: "Featured · Press"
 project_tag: "Studio"

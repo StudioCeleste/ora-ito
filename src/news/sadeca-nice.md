@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Sadeca Nice"
+description: "Du 6 au 14 novembre 2010 — Cette année, Ora-ïto est l'invité d'honneur du salon du meuble de Nice et présente une exposition en compagnie de Pierre Paulin…"
+description_auto: true
 locale: "fr"
 published_date: "6 novembre 2010"
 Rubrique: "Événements"

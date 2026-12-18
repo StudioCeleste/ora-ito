@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Pïa"
+description: "Pïa, gamme Audio — design Ora-ïto. Deux écouteurs courbes d’une symétrie parfaite, deux câbles fusionnant pour ne former qu’une seule ligne. Une…"
+description_auto: true
 locale: "fr"
 Gamme: "Audio"
 year: "2013"

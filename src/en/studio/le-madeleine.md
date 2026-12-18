@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "The Madeleine"
+description: "The Madeleine — architecture, designed by Ora-ïto for Three Quarters (2013). To offer to the Trois-Quartiers a lobby worthy of their location at the…"
+description_auto: true
 locale: "en"
 category: "Architecture"
 brand: "Three Quarters"

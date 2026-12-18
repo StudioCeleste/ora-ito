@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Chaise UFO"
+description: "Chaise UFO — mobilier, design Ora-ïto pour Vondom (2015). La collection est le résultat « d’expériences de mutation génétique » entre les langages…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Vondom"

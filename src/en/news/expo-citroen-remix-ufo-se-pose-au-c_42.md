@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Expo Citroën [RE]MIX — UFO d'Ora ïto se pose au Champs-Élysées"
+description: "Pour l’occasion, la vitrine internationale de la Marque sur les Champs-Élysées propose un véritable voyage dans le temps mêlant héritage et créativité au…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 6, 2015"
 Rubric: "Events"
 project_tag: "Studio"

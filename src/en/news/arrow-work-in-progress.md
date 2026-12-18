@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Arrow — Work in Progress"
+description: "Avec cette pièce unique, créée en exclusivité pour la White Moon Gallery, le travail visionnaire d’Ora-ïto cible le point d’intersection entre architecture…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 14, 2012"
 project_tag: "Studio"
 gallery:

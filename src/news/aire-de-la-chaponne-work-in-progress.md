@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Aire de la Chaponne — Work in progress"
+description: "La poésie et l’harmonie de l’aire lui confèrent des vertus relaxantes : l’espace Eden est source de bien être. Sa beauté pure et simple est une réponse…"
+description_auto: true
 locale: "fr"
 published_date: "11 juillet 2012"
 project_tag: "Studio"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ora ïto et Alstom dévoilent le nouveau tramway de Nice"
+description: "Ora-ïto pense la nouvelle génération de tramways Alstom Citadis X 05 à l’échelle de la ville pour dessiner une rame organique et rationnelle. Le capot à…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 24, 2016"
 project_tag: "Studio"
 gallery:

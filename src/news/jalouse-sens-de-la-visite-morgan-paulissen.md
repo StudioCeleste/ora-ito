@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Jalouse — Sens de la visite - Morgan Paulissen"
+description: "Au 19, rue Herold dans le Ier arrondissement de Paris, l'effervescence est à son comble. Des portes claquent, des voix résonnent, les femmes de ménage…"
+description_auto: true
 locale: "fr"
 published_date: "1 février 2013"
 Rubrique: "Presse"

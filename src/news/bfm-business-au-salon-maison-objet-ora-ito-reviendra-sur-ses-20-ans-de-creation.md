@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "BFM Business — Au Salon Maison&Objet, Ora-ïto reviendra sur ses 20 ans de création"
+description: "Ce lundi 29 août 2016, on reçoit le designer Ora-ïto. Considéré comme l'enfant terrible du design, il a accumulé les prix et les distinctions au fil des…"
+description_auto: true
 locale: "fr"
 published_date: "5 septembre 2016"
 Rubrique: "Événements"

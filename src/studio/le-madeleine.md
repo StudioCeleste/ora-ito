@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Le Madeleine"
+description: "Le Madeleine — architecture, design Ora-ïto pour Trois Quartiers (2013). Pour offrir aux Trois-Quartiers un lobby digne de leur situation à l'entrée des…"
+description_auto: true
 locale: "fr"
 category: "Architecture"
 brand: "Trois Quartiers"

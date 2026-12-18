@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "NICE MATIN —  Ora Ito : l’aura du designer sur les rames et les stations"
+description: "Ora-ïto. Non, non, il n’est pas japonais. Né à Marseille en 1977, le designer du tramway est le fils du célèbre joaillier niçois Pascal Morabito…"
+description_auto: true
 locale: "fr"
 published_date: "19 décembre 2019"
 Rubrique: "Presse"

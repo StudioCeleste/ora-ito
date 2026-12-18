@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Carol"
+description: "Carol — design Ora-ïto. The Caröl dual USB cable allows you to charge 2 devices simultaneously. Matched with the Mïcha mains charger and the Teö cigarette…"
+description_auto: true
 locale: "en"
 Range: "Charge"
 year: "2013"

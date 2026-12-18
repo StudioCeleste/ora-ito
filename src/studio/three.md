@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Three"
+description: "Three — cosmétique, design Ora-ïto pour Adidas (2003). Pour la marque aux 3 bandes, Ora-ïto a dessiné un flacon à la forme de galet qui sort du lot par son…"
+description_auto: true
 locale: "fr"
 category: "Cosmétique"
 brand: "Adidas"

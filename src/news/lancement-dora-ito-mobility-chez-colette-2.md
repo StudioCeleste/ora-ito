@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Lancement d'Ora ïto Mobility chez Colette"
+description: "Avec Ora-ïto Mobility la matière devient l’ADN de l’électronique et son toucher offre aux produits un supplément d’âme. L’utilisation du Kvadrat, sur les…"
+description_auto: true
 locale: "fr"
 published_date: "9 septembre 2013"
 Rubrique: "Événements"

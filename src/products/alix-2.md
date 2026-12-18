@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Alïx"
+description: "Alïx, gamme Protection — design Ora-ïto. Hommage à la palette de couleurs de Le Corbusier, clin d’œil au MAMO, centre d’art de la ville de Marseille conçu…"
+description_auto: true
 locale: "fr"
 Gamme: "Protection"
 year: "2013"

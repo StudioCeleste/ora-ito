@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Sculpture Reebok"
+description: "Sculpture Reebok — prototype, design Ora-ïto pour Hi-Macs (2011). Pour Ora-ïto, l’intérêt de la RealFlex de Reebok n’est pas la tige mais la semelle. « La…"
+description_auto: true
 locale: "fr"
 category: "Prototype"
 brand: "Hi-Macs"
@@ -12,4 +14,5 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/346.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/1100.jpg"
 ---
-<p style="text-align: justify;">Never mind the upper of Reebok’s RealFlex shoe for Ora-ïto, the interest lies all in the sole. The sole is the most beautiful part of a trainer, says Ora-ïto. It’s there that the sense of movement and the graphic power is found. It’s like a landscape. It is exactly that idea that Ora-ïto has realised in the form of a pop art-inspired bas-relief work, a sculpture painting that echoes the 76 independent sensors on the sole of the RealFlex in mid-twist and undulation. The piece, which is produced by Candido Hermida, is made of Hi-Macs®, a cuttable, thermo-formable, stone-like bauxite/acrylic mix, chosen for its ability to offer one unbroken, seamless sheet for the 3m-wide work, and with the strength to take the considerable weight. My style of dress is more classic now but I still have my trainer collection and I’d love to do the sole of all the iconic sneaker soles this way,’ says Ora-ïto.</p>
+<p style="text-align: justify;">Pour Ora-ïto, l’intérêt de la RealFlex de Reebok n’est pas la tige mais la semelle. « La semelle est la plus belle partie d’une basket. C’est là que se trouvent le mouvement et la force graphique. C’est comme un paysage. » C’est précisément cette idée qu’il a traduite en un bas-relief d’inspiration pop art, un tableau-sculpture qui reprend les 76 capteurs indépendants de la semelle RealFlex en pleine torsion.</p>
+<p style="text-align: justify;">Réalisée par Candido Hermida, la pièce est en Hi-Macs®, un composite minéral et acrylique thermoformable, choisi parce qu’il permet une seule plaque continue et sans joint sur les 3 mètres de l’œuvre, tout en supportant son poids considérable. « Je m’habille de façon plus classique aujourd’hui, mais j’ai gardé ma collection de baskets, et j’aimerais traiter ainsi toutes les semelles mythiques », confie Ora-ïto.</p>

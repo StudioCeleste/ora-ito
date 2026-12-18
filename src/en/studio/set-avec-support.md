@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Set of 5 utensils with support"
+description: "Set of 5 utensils with support — tableware, designed by Ora-ïto for Guzzini (2013). The kitchen utensil kit with base consists of five utensils: large…"
+description_auto: true
 locale: "en"
 category: "Tableware"
 brand: "Guzzini"

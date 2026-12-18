@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Maison&Objet — Ora Ito, 20 ans déjà !"
+description: "Quel est le lien entre un flacon de parfum Guerlain, le tramway de Nice, un concept-car Citroën, une canette de bière Heineken, une chaise Cassina, un…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "August 26, 2016"
 Rubric: "Events"
 project_tag: "Studio"

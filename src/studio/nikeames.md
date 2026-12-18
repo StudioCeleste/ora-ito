@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Nikeames"
+description: "Nikeames — accessoires, design Ora-ïto pour Nike (2018). Ora-ïto rend hommage au couple de designers américains avec le design de chaussures “Nikeames”. Les…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Nike"
@@ -10,7 +12,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2021/10/Nikeames_01_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2021/10/Nikeames_03_1960x1120.jpg"
 ---
-Ora ïto rend hommage au couple de designers américains avec le design de chaussures “Nikeames”.
+Ora-ïto rend hommage au couple de designers américains avec le design de chaussures “Nikeames”.
 
 Les sections en bois conçues pour s’enrouler autour de la chaussure s’inspirent de la coque en contreplaqué moulé du fauteuil Eames Lounge 670, conçu pour Herman Miller en 1956.
 

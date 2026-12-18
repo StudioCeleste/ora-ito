@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Votive"
+description: "Votive — tableware, designed by Ora-ïto for Christofle (2011). With this collection with a divinatory name, Ora-ïto subtly reconnects with antiquity, and…"
+description_auto: true
 locale: "en"
 category: "Tableware"
 brand: "Christofle"

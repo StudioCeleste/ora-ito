@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Evo-mobil — Moscow Design Week 2010"
+description: "Les plus grands designers participeront à des événements de la Moscow Design Week, avec des noms comme Maarten Baas, Giulio Cappellini, Luigi Colani, Jaime…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 28, 2010"
 Rubric: "Events"
 project_tag: "Studio"

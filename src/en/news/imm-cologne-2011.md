@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "IMM Cologne 2011"
+description: "IMM Cologne est l’événement international principal de l’industrie du mobilier et du design intérieur. Durant les 5 jours de ce salon, plus de 1000…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 2, 2011"
 Rubric: "Events"
 project_tag: "Studio"

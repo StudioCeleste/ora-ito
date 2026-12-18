@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Monroe"
+description: "Monroe — lighting, designed by Ora-ïto for Artemide (2007). Monroe is a table lamp, made of steel and fiberglass, which thanks to the two pivots located on…"
+description_auto: true
 locale: "en"
 category: "Lighting"
 brand: "Artemide"

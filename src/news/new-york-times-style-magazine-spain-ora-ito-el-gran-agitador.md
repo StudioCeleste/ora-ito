@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "NEW YORK TIMES STYLE MAGAZINE SPAIN — Ora ïto el gran agitador"
+description: "Ora-ïto, el diseñador más irreverente del siglo XXI, ha convertido el lenguaje de las formas en una provocación. Nadie mejor que él para demostrar que, en…"
+description_auto: true
 locale: "fr"
 published_date: "20 décembre 2019"
 Rubrique: "Presse"

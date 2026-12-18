@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "AD Intérieurs 2016 — La cuisine en réflexions"
+description: "Lancée en 2010 à l’occasion des 10 ans du magazine, la manifestation AD Intérieurs célèbre le travail des architectes et designers d’intérieur. « La cuisine…"
+description_auto: true
 locale: "fr"
 published_date: "14 septembre 2016"
 Rubrique: "Événements"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Emily"
+description: "Emily — design Ora-ïto. Designed from materials used in interior architecture, the portable Bluetooth speaker integrates perfectly into the spaces that…"
+description_auto: true
 locale: "en"
 Range: "Audio"
 year: "2013"

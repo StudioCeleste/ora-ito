@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "DESIGNBOOM — Ora Ito designs 'futuristic and friendly' metro in Marseille"
+description: "Paris-based designer Ora-ïto is working with French rail transport company Alstom to create the upcoming Marseille metro. Carriages feature a minimal white…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "27 mai 2020"
 Rubrique: "Presse"
 project_tag: "Studio"

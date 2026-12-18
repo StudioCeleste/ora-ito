@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Lancement Dunlopillo — Vivez comme vous aimez"
+description: "Design et modularité, plaisir et accessibilité. Voilà qui résume parfaitement la nouvelle collection Dunlopillo. Cette collection inédite propose des…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "May 25, 2010"
 Rubric: "Events"
 project_tag: "Studio"

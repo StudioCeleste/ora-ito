@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ora-Gami Buffet"
+description: "Ora-Gami Buffet — furniture, designed by Ora-ïto for Steiner (2010). Based on the idea of ​​facade deformation, the collection of sectional furniture for…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Steiner"

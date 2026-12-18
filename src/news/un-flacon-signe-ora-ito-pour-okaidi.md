@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Un flacon signé Ora ïto pour Okaïdi"
+description: "Un flacon signé Ora-ïto Dessiné par Ora-ïto, le flacon bouscule les codes classiques du design de parfum. Traduisant la dimension senso-ludique chère à…"
+description_auto: true
 locale: "fr"
 published_date: "17 décembre 2014"
 project_tag: "Studio"

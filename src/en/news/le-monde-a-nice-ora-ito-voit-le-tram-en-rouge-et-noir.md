@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Le Monde — À Nice, Ora-ïto voit le tram en rouge et noir"
+description: "Pour la future ligne 2, qui reliera l’aéroport au port en moins d’une demi-heure en 2018, le designer proposait plusieurs habillages. Les Niçois ont tranché…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 26, 2016"
 Rubric: "Press"
 project_tag: "Studio"

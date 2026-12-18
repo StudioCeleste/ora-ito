@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Paris Match — Chantal Thomass & Ora ïto réveillent l'hôtellerie parisienne"
+description: "Paris Match. Du Vice Versa à l’Hôtel O, on navigue de Dante à Kubrick, entre enfer, paradis et galaxie. Pour mieux monter au 7e ciel?? Ora-ïto. Nos hôtels…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "March 1, 2013"
 Rubric: "Press"
 gallery:

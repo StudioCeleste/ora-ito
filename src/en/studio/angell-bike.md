@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Angell Bike"
+description: "Angell Bike — transportation, designed by Ora-ïto for Angell (2020). Ora-ïto teamed up with entrepreneur Marc Simoncini to create the Angell bike. With a…"
+description_auto: true
 locale: "en"
 category: "Transportation"
 brand: "Angell"
@@ -12,11 +14,11 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2020/05/AngellBike_01_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2020/05/AngellBike_03_1960x1120.jpg"
 ---
-Ora Ito teamed up with entrepreneur Marc Simoncini to create the Angell bike.
+Ora-ïto teamed up with entrepreneur Marc Simoncini to create the Angell bike.
 
 With a sleek rounded frame and weighing just 13.9kg, the e-bike offers a smart and effortless way to get around town.
 
-The idea for the bike came to Marc Simoncini in the spring of 2017 when he asked "how can we create the best electric bike in the world?" After enlisting the help of Ora Ito, the pair created a magnificent streamlined design in aluminum and carbon.
+The idea for the bike came to Marc Simoncini in the spring of 2017 when he asked "how can we create the best electric bike in the world?" After enlisting the help of Ora-ïto, the pair created a magnificent streamlined design in aluminum and carbon.
 
 The design features a touchscreen on the handlebars, allowing users to be informed of weather forecasts, air quality information, battery levels, speed and calories burned. The Angell bike also has a removable battery weighing less than 2 kg and hyperbolic indicator lights.
 

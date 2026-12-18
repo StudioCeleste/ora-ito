@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "TECHNIKART — L’Art selon Ora ïto : Entre Réalité et Réinvention"
+description: "Par Victoire Partouche Difficile de ne pas demeurer subjugué par la trajectoire d’Ora-ïto. En 1997, débute un parcours d’audace sans pareil en piratant les…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "August 23, 2024"
 Rubric: "Press"
 project_tag: "Ora ïto"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Dezeen — Ora Ito uses hundreds of wooden slats for snaking oak stair at LVMH offices"
+description: "French designer Ora-ïto has cut and pieced together over 400 wooden slats to create this staircase, which twists up the Paris offices for one of the world's…"
+description_auto: true
 locale: "en"
 published_date: "October 26, 2017"
 Rubric: "Press"

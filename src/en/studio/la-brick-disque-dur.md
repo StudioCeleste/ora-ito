@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Brig"
+description: "Brig — technology, designed by Ora-ïto for LaCie (2006). A completely new fun design. The new Brick hard drive expresses joy in a user-friendly…"
+description_auto: true
 locale: "en"
 category: "Technology"
 brand: "LaCie"

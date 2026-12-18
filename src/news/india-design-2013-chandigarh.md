@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "India Design 2013 — Chandigarh"
+description: "A l'occasion de l'India Design 2013, visite de Chandigarh pour voir la sculpture de Le Corbusier."
+description_auto: true
 locale: "fr"
 published_date: "14 mars 2013"
 Rubrique: "Événements"

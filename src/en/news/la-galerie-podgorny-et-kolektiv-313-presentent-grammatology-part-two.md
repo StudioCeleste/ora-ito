@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "La galerie Podgorny et Kolektiv 313 présentent — Grammatology, Part Two"
+description: "Après le premier opus Grammatology, Part One à Saint-Paul de Vence, Ora-ïto poursuit son exploration artistique en présentant une nouvelle exposition à…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "July 26, 2024"
 Rubric: "Events · Featured"
 project_tag: "Ora ïto"

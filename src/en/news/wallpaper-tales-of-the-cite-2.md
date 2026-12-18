@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Wallpaper* — Tales of the cité"
+description: "Nous sommes désolés, ce texte est seulement disponible en anglais. Vous pouvez nous contacter directement pour toutes informations supplémentaires. — Studio…"
+description_auto: true
 locale: "en"
 published_date: "May 29, 2013"
 Rubric: "Press"

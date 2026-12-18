@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "CIRCLE MAGAZINE — \"Ketch d'autore\""
+description: "Interview by Chiara Cantoni There is no end to the iconic brands interpreted by the exuberant vision of Ora-ïto and, considering the list of excellent…"
+description_auto: true
 locale: "en"
 published_date: "May 27, 2020"
 Rubric: "Press"

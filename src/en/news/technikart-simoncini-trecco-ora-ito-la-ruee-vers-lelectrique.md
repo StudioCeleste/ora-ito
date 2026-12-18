@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "TECHNIKART — Simoncini, Trecco & Ora ïto : « La Ruée Vers L'électrique… »"
+description: "Les livraisons du vélo électrique next-gen du trio Marc Simoncini, Jules Trecco (les deux boss du fonds d’investissement Jaïna Capital) et Ora-ïto…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 13, 2021"
 Rubric: "Featured · Press"
 project_tag: "Studio"

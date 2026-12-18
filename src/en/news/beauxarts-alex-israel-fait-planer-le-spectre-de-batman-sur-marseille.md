@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "BeauxArts — Alex Israel fait planer le spectre de Batman sur Marseille"
+description: "Plasticien, mais aussi designer de lunettes de soleil et collaborateur dans la mode, l’artiste californien Alex Israel déclare sa flamme à une icône…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "July 8, 2019"
 Rubric: "Press"
 project_tag: "MAMO"

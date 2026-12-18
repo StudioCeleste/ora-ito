@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "CREE — Ora ïto designer et bien plus..."
+description: "CREE — Ora ïto designer et bien plus...: Ora-ïto news, September 13, 2016. Auteur : Christophe Le Gac Texte retranscit par Emma Nubel"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 13, 2016"
 Rubric: "Press"
 project_tag: "Ora ïto"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Coupe Cigare"
+description: "Coupe Cigare — accessoires, design Ora-ïto pour Christofle (2009). Fidèle à sa philosophie, Ora-ïto conçoit une collection à la simplicité très étudiée qui…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Christofle"

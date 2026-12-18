@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Iconic"
+description: "Iconic — packaging, designed by Ora-ïto for Heineken (2006). Iconic In 2006, Heineken once again asked Ora-ïto to imagine the evolution of the first Paco…"
+description_auto: true
 locale: "en"
 category: "Packaging"
 brand: "Heineken"

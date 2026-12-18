@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Teö"
+description: "Teö, gamme Charge — design Ora-ïto. Le chargeur allume-cigare Teö, fourni avec câble double USB Caröl permet de charger 2 appareils simultanément dans sa…"
+description_auto: true
 locale: "fr"
 Gamme: "Charge"
 year: "2013"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Vitrine Pucci — Colette"
+description: "Pour célébrer l’univers Ora-ïto, l’emblématique concept-store de la rue Saint Honoré, Colette, lui rend hommage en lui dédiant ses vitrines. Dès lors, le…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "August 30, 2010"
 Rubric: "Events"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Salon Maison&Objet : Ora-ïto + Stepevi"
+description: "Ora-ïto a imaginé une nouvelle collection de tapis, réalisée en collaboration avec Stepevi, construits sur des jeux de lignes et de reliefs. Inscrits dans…"
+description_auto: true
 locale: "fr"
 published_date: "1 février 2011"
 Rubrique: "Événements"

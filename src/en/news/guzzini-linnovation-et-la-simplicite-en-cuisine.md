@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Guzzini — L’innovation et la simplicité en cuisine"
+description: "Ora-ïto a dessiné pour Guzzini une série d’articles pensés pour la préparation des aliments qui comprend : un bloc de couteaux, un kit d’ustensiles de…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "January 22, 2013"
 project_tag: "Studio"
 gallery:

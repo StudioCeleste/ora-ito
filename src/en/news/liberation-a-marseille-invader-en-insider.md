@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "LIBÉRATION — À Marseille, Invader en insider"
+description: "Surprise ! L'artiste a débarqué dans la ville méditerranéenne pour une invasion massive de mosaïques. En bonus, une installation au MaMo sur le toit de la…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 5, 2021"
 Rubric: "Press"
 project_tag: "MAMO"

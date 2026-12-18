@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Purple portrait by Olivier Zahm — Ora ïto the MAMO in Marseille"
+description: "Nous sommes désolés, ce texte est seulement disponible en anglais. Vous pouvez nous contacter directement pour toutes informations supplémentaires. — Studio…"
+description_auto: true
 locale: "en"
 published_date: "March 5, 2013"
 Rubric: "Press"

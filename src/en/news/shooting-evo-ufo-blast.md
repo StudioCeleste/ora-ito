@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Shooting UFO — Blast"
+description: "Pour son nouveau numéro consacré au Nouveaux Nomades et à la mobilité, le magazine Blast a organisé un shooting exceptionnel présentant la création hybride…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "July 7, 2011"
 Rubric: "Press"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Hubby"
+description: "Hubby — technology, designed by Ora-ïto for LaCie (2008). A unique design. Expertly combining form and function, the LaCie Huby stands out as much for its…"
+description_auto: true
 locale: "en"
 category: "Technology"
 brand: "LaCie"

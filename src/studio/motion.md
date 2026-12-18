@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Motion"
+description: "Motion — mobilier, design Ora-ïto pour Dunlopillo (2012). Le module qui fait tout. Chauffeuse facile à moduler, à ranger et donc à déplacer. En créant une…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Dunlopillo"
@@ -20,4 +22,4 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/03/Dunlopillo_4_2000x1125.jpg"
 ---
 <p style="text-align: justify;">Le module qui fait tout. Chauffeuse facile à moduler, à ranger et donc à déplacer.</p>
-<p style="text-align: justify;">En créant une ligne de sièges “nouvelle génération” pour Dunlopillo, Ora-Ito a souhaité inventer une collection modulable et facile à vivre : sofa, lounge, pouf, convertible dénués de toute manipulation complexe. Du petit au grand intérieur, des modèles qui répondent à tous les styles de vie.</p>
+<p style="text-align: justify;">En créant une ligne de sièges “nouvelle génération” pour Dunlopillo, Ora-ïto a souhaité inventer une collection modulable et facile à vivre : sofa, lounge, pouf, convertible dénués de toute manipulation complexe. Du petit au grand intérieur, des modèles qui répondent à tous les styles de vie.</p>

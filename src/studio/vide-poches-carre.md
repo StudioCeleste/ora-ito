@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Vide-poches carré"
+description: "Vide-poches carré — art de la table, design Ora-ïto pour Christofle (2011). Avec cette collection au nom divinatoire, Ora-ïto renoue subtilement avec…"
+description_auto: true
 locale: "fr"
 category: "Art de la table"
 brand: "Christofle"

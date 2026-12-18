@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "FORBES — R17 electric : le restomod élégant de l’emblématique Renault 17 par Ora ïto"
+description: "Par Dominique Busso Des vélos, des meubles, des chaussures, des flacons de parfum, des casques audio, des lunettes, le métro de Marseille, le tram de Nice…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 30, 2024"
 Rubric: "Featured · Press"
 project_tag: "Studio"

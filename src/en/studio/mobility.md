@@ -1,10 +1,12 @@
 ---
 layout: project.njk
 title: "Giotto"
+description: "Giotto — technology, designed by Ora-ïto (2014). View the collection The Gïotto helmet is characterized by its deliberately structured silhouette. On its…"
+description_auto: true
 locale: "en"
 category: "Technology"
-brand: "Ora ïto"
-collection: "Ora ïto"
+brand: "Ora-ïto"
+collection: "Ora-ïto"
 year: "2014"
 gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/GiottoFinal1.jpg"
@@ -16,7 +18,7 @@ gallery:
 <p class="feat-p">Red Dot Design Award Winner 2014</p>
 <a href="http://www.ora-ito.com//mobility/" title="Voir la collection Mobility">View the collection</a>
 
-The Gïotto helmet is characterized by its deliberately structured silhouette. On its scale, it echoes the creations of the Ora ïto studio. A flagship piece of the collection, Gïotto mixes machined metal parts with a fabric covering. A tactile encounter that marks the influence of furniture design. Little extra: a docking jack allows you to share your music with your friends.
+The Gïotto helmet is characterized by its deliberately structured silhouette. On its scale, it echoes the creations of the Ora-ïto studio. A flagship piece of the collection, Gïotto mixes machined metal parts with a fabric covering. A tactile encounter that marks the influence of furniture design. Little extra: a docking jack allows you to share your music with your friends.
 <ul>
 <li>Superior sound quality</li>
 <li>Adjustable/adjustable headband</li>

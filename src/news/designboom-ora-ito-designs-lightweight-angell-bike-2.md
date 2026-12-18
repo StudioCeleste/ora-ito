@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "DESIGNBOOM — Ora Ito designs lightweight Angell bike"
+description: "For his latest project paris-based designer Ora-ïto has teamed up with entrepreneur Marc Simoncini to create the Angell bike. With a stylish rounded frame…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "27 mai 2020"
 Rubrique: "Presse"
 project_tag: "Studio"

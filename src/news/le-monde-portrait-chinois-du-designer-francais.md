@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Le Monde — Portrait chinois du designer Français Ora ïto"
+description: "Par Véronique Lorelle Autodidacte surdoué, Ora-ïto, 39 ans, est entré dans le design par effraction, en créant, en 1997, des objets virtuels inspirés par…"
+description_auto: true
 locale: "fr"
 published_date: "10 octobre 2016"
 Rubrique: "Presse"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "NANO restaurant pop-up by Ora Ito"
+description: "Installé dans le quartier Étienne Marcel, cher à Ora-ïto, le Nano est le tout premier restaurant du créateur, à mi chemin entre une galerie d’art et une…"
+description_auto: true
 locale: "fr"
 published_date: "28 juillet 2013"
 project_tag: "Studio"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "LES ECHOS — Ora ïto révolutionne le vélo électrique avec Angell"
+description: "« Nous voulons être au vélo électrique ce que l'iPhone a été au marché du téléphone portable », lance Marc Simoncini en levant le voile sur Angell, son…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "December 22, 2019"
 Rubric: "Press"
 project_tag: "Studio"

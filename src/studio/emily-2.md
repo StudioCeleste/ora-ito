@@ -1,10 +1,12 @@
 ---
 layout: project.njk
 title: "Emïly"
+description: "Emïly — technologie, design Ora-ïto (2014). Voir la collection Conçue dans des matières utilisées dans l’architecture d’intérieur, l’enceinte Bluetooth…"
+description_auto: true
 locale: "fr"
 category: "Technologie"
-brand: "Ora ïto"
-collection: "Ora ïto"
+brand: "Ora-ïto"
+collection: "Ora-ïto"
 year: "2014"
 gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/04/Emily_Final_3_1960x1120.jpg"

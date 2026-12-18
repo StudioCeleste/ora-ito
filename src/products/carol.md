@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Caröl"
+description: "Caröl, gamme Charge — design Ora-ïto. Le câble double USB Caröl permet de charger 2 appareils simultanément. Assorti au chargeur secteur Mïcha et au…"
+description_auto: true
 locale: "fr"
 Gamme: "Charge"
 year: "2013"

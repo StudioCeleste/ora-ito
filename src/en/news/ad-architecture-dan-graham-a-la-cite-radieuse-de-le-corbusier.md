@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "AD Architecture — Dan Graham à la Cité radieuse de Le Corbusier"
+description: "Le toit-terrasse de la Cité radieuse accueille en ce moment une belle carte blanche offerte à l’artiste Dan Graham, baptisée Observatory Playground.…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 16, 2015"
 Rubric: "Press"
 project_tag: "MAMO"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Composable Ora-Gami"
+description: "Composable Ora-Gami — mobilier, design Ora-ïto pour Steiner (2010). Basée sur l’idée de déformation de façade, la collection de meubles composables pour le…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Steiner"

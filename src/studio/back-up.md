@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Back Up"
+description: "Back Up — accessoires, design Ora-ïto pour Virtual Products (1999). Le Back Up Louis Vuitton fait son apparition en 1999 dans les pages du magazine Jalouse…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Virtual Products"

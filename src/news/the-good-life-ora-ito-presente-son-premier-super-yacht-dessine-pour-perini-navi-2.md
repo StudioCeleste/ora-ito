@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "THE GOOD LIFE — Ora-ïto présente son premier super-yacht, dessiné pour Perini Navi"
+description: "Le chantier italien a demandé au designer français de réinterpréter son best-seller, un super-yacht de 56 mètres Ora-ïto ne cesse d’explorer de nouveaux…"
+description_auto: true
 locale: "fr"
 published_date: "17 juin 2020"
 project_tag: "Studio"

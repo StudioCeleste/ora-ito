@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Stylia — Avis de tendance"
+description: "A partir du 15 février, Sandrine Quétier vous donne rendez-vous tous les vendredis à 20h10, pour son tout nouveau magazine art de vivre ! « Avis de…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "March 8, 2013"
 Rubric: "Press"
 gallery:

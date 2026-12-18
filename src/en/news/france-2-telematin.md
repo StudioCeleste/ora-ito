@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "France 2 — Télématin"
+description: "William Leymergie propose une émission destinée à ceux qui se lèvent tôt. Parmi la liste des différentes rubriques abordées tout au long de la semaine…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "January 10, 2013"
 Rubric: "Press"
 gallery:

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Fauteuil Ora-Gami"
+description: "Fauteuil Ora-Gami — mobilier, design Ora-ïto pour Steiner (2010). Marqués par l’incidence des inclinaisons du dossier et de ses accoudoirs, le fauteuil…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Steiner"

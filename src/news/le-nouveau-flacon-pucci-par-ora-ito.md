@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Le nouveau flacon Pucci par Ora ïto"
+description: "Parti d’un emblématique imprimé, le designer a choisi l’expression du motif « bubble », une petite bulle ovale qui se répète à l’envi sur les tissus…"
+description_auto: true
 locale: "fr"
 published_date: "15 octobre 2010"
 project_tag: "Studio"

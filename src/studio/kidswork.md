@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Kids@Work"
+description: "Kids@Work — mobilier, design Ora-ïto pour Habitat (2008). Ce bureau a été spécialement imaginé pour les designers, artistes et penseurs en herbe ! Sa forme…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Habitat"

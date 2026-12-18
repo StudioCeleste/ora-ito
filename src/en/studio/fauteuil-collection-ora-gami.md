@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ora-Gami armchair"
+description: "Ora-Gami armchair — furniture, designed by Ora-ïto for Steiner (2010). Marked by the incidence of the inclinations of the backrest and its armrests, the…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Steiner"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Canal Plus — Les Bayes de JP avec Ora ïto / Le Corbusier"
+description: "Canal Plus — Les Bayes de JP avec Ora ïto / Le Corbusier: Ora-ïto news, May 26, 2015. Le Corbusier - Les Bayes de JP du 26/05"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "May 26, 2015"
 Rubric: "Press"
 project_tag: "MAMO"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Kiosques de presse"
+description: "Kiosques de presse — architecture, design Ora-ïto pour Uni­bail-Ro­dam­co (2011). Les plus grands centres commerciaux équipés des plus beaux kiosques de…"
+description_auto: true
 locale: "fr"
 category: "Architecture"
 brand: "Uni­bail-Ro­dam­co"
@@ -11,8 +13,8 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/Unibail_3_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/Unibail_4_1960x1120.jpg"
 ---
-<p style="text-align: justify;">Les plus grands centres commerciaux équipés des plus beaux kiosques de presse avec Ora ïto Unibail-Rodamco et Mediakiosk, filiale de Presstalis (ex-NMPP) ont lancé une initiative originale en faisant concourir trois protagonistes majeurs du design contemporain (Ora ïto, Patrick Jouin et Matthieu Paillard) pour concevoir un modèle de kiosque de presse totalement inédit, qui a vocation à être implanté dans les plus grands centres commerciaux du groupe Unibail-Rodamco. Ce dernier est notamment propriétaire et gestionnaire des Quatre Temps, du Forum des Halles, de Vélizy 2, de Parly 2, de Carré Sénart ou de Lyon Part-Dieu.</p>
-<p style="text-align: justify;">Le projet d’Ora ïto a été choisi pour son geste créatif novateur, qui revisite ce classique du paysage urbain français; il créé un effet de surprise qui participe pleinement de l‘expérience d‘un parcours shopping.</p>
+<p style="text-align: justify;">Les plus grands centres commerciaux équipés des plus beaux kiosques de presse avec Ora-ïto Unibail-Rodamco et Mediakiosk, filiale de Presstalis (ex-NMPP) ont lancé une initiative originale en faisant concourir trois protagonistes majeurs du design contemporain (Ora-ïto, Patrick Jouin et Matthieu Paillard) pour concevoir un modèle de kiosque de presse totalement inédit, qui a vocation à être implanté dans les plus grands centres commerciaux du groupe Unibail-Rodamco. Ce dernier est notamment propriétaire et gestionnaire des Quatre Temps, du Forum des Halles, de Vélizy 2, de Parly 2, de Carré Sénart ou de Lyon Part-Dieu.</p>
+<p style="text-align: justify;">Le projet d’Ora-ïto a été choisi pour son geste créatif novateur, qui revisite ce classique du paysage urbain français; il créé un effet de surprise qui participe pleinement de l‘expérience d‘un parcours shopping.</p>
 <p class="feat-p">« Un design identifiable instantanément, largement ouvert, doux et clair. Véritable « objet » nous avons privilégié des lignes simplifiées, une silhouette adoucie »</p>
 Le Jury était composé des personnalités suivantes :
 • Jean-Paul Abonnenc, Directeur Général de Mediakiosk

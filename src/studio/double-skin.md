@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Double Skin"
+description: "Double Skin — mobilier, design Ora-ïto pour Zeritalia (2009). Double Skin pour Zeritalia est une combinaison de tables basses qui s’opposent et se…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Zeritalia"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Wallpaper* — In the frame: standout designs from around the globe"
+description: "French designer Ora-ïto and rail company Alstom have unveiled their designs for Nice's new tramway. True to form, the design complies with Ora-ïto's…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "10 mars 2016"
 Rubrique: "Presse"
 project_tag: "Studio"

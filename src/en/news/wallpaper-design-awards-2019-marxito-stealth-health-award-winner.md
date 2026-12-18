@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Wallpaper* Design Awards 2019 — Marxito: Stealth Health award winner"
+description: "Ora-ïto and Thierry Marx are awarded a \"stealth health\" design award by Wallpaper magazine for their Marxito restaurant concept. STEALTH HEALTH Virtuous…"
+description_auto: true
 locale: "en"
 published_date: "February 9, 2019"
 Rubric: "Events"

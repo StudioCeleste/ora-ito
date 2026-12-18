@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Exposition Musée des Arts Décoratifs — French Touch"
+description: "A travers plusieurs centaines de flyers, de pochettes de disque, de vidéos, les arts décoratifs, retracent dans une scénographie du collectif 1024, cette…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 12, 2012"
 Rubric: "Events"
 project_tag: "Studio"

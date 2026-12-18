@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "L'OFFICIEL — La nouvelle ère d’Ora ïto"
+description: "Par Pauline Borgogno Ora-ïto est le témoin d'une nouvelle ère où les frontières entre design architecture et art se fondent entre elles, pour laisser…"
+description_auto: true
 locale: "fr"
 published_date: "5 juillet 2024"
 Rubrique: "Presse"

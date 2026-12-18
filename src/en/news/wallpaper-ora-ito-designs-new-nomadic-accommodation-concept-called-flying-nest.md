@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Wallpaper* – Ora-ïto designs new nomadic accommodation concept called Flying Nest"
+description: "Imagine a hotel room that can travel around the world, following its clients to business meetings, festivals or sporting events, no matter how inaccessible.…"
+description_auto: true
 locale: "en"
 published_date: "December 19, 2018"
 Rubric: "Press"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ouverture du restaurant MARXITO"
+description: "Cuisiné par Thierry Marx Designé par Ora-ïto Le talent conjugué de deux grands noms au service d’une streetfood belle, bonne et éthique. C’est un projet…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 25, 2018"
 project_tag: "Studio"
 gallery:

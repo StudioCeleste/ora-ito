@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Maison&Objet — Ora ïto, 20 ans de créativité"
+description: "Déjà vingt ans au service de la création pour le designer français Ora-ïto, qui évoque lors d’une conférence de MAISON&OBJET son parcours, ses méthodes pour…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 28, 2016"
 Rubric: "Events"
 project_tag: "Ora ïto"

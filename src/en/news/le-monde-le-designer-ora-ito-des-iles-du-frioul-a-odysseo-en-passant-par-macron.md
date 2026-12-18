@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "LE MONDE — Le designer Ora ïto, des îles du Frioul à Odysseo en passant par Macron"
+description: "Le designer habitué aux coups d’éclat va copiloter le projet Odysseo à Marseille, un lieu de recherche et de sensibilisation à l’environnement, présenté par…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 25, 2021"
 Rubric: "Featured · Press"
 project_tag: "Ora ïto"

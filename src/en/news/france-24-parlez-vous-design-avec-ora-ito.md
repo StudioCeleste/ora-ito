@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "France 24 — Parlez-vous design ?"
+description: "Cette semaine nous vous emmenons au salon international Maison&Objet, pour cette nouvelle édition de 7 jours en France entièrement consacrée au design…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 17, 2015"
 Rubric: "Events"
 project_tag: "Ora ïto"

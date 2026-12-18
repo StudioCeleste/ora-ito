@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "France 2 / Télématin Tendances — Dan Graham au MAMO à Marseille"
+description: "Cette nouvelle exposition « Observatory / Playground » aura lieu du 14 juin au 20 septembre 2015. Choisi par Ora-ïto après Xavier Veilhan et Daniel Buren…"
+description_auto: true
 locale: "fr"
 published_date: "16 septembre 2015"
 Rubrique: "Événements"

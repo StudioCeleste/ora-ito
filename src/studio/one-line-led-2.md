@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "One Line LED"
+description: "One Line LED — luminaire, design Ora-ïto pour Artemide (2007). Lampe de table, extension de gamme de la série One line. Elle utilise la nouvelle source à…"
+description_auto: true
 locale: "fr"
 category: "Luminaire"
 brand: "Artemide"

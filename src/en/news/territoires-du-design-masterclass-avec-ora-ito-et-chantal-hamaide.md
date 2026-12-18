@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Territoires du Design — Masterclass avec Ora ïto et Chantal Hamaide"
+description: "Territoires du Design — Masterclass avec Ora-ïto et Chantal Hamaide En partenariat avec INTRAMUROS pour PARIS DESIGN WEEK Lundi 8 septembre à 18H au…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 1, 2014"
 Rubric: "Events"
 project_tag: "Ora ïto"

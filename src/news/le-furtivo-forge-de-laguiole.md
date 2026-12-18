@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Le Furtivo — Forge de Laguiole"
+description: "Fin 2009 c’est une très belle histoire qui se concrétise entre la forge de Laguiole et le designer iconoclaste Ora-ïto. La marque se tourne vers le créateur…"
+description_auto: true
 locale: "fr"
 published_date: "19 octobre 2010"
 project_tag: "Studio"

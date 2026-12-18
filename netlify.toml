@@ -1,3 +1,39 @@
 [build]
   command = "npm run build"
   publish = "_site"
+
+# Anciennes pages en double de /projets/ : on redirige pour ne garder qu'une URL.
+[[redirects]]
+  from = "/products/"
+  to = "/projets/"
+  status = 301
+
+[[redirects]]
+  from = "/products/index.html"
+  to = "/projets/"
+  status = 301
+
+[[redirects]]
+  from = "/produits/*"
+  to = "/projets/"
+  status = 301
+
+[[redirects]]
+  from = "/en/products/"
+  to = "/en/projets/"
+  status = 301
+
+[[redirects]]
+  from = "/en/products/index.html"
+  to = "/en/projets/"
+  status = 301
+
+[[redirects]]
+  from = "/en/profil_src.html"
+  to = "/en/profil/"
+  status = 301
+
+[[redirects]]
+  from = "/en/mamo_src.html"
+  to = "/en/mamo/"
+  status = 301

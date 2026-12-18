@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "NUMÉRO — En s'inspirant d'un phénomène astral, Ora-ïto propose une version revisitée de la Patrimony de Vacheron Constantin"
+description: "Harmonie Céleste Par Nicolas Salomon Numéro Homme 48 En s'inspirant d'un phénomène astral, Ora-ïto, le designer autodidacte et touche-à-tout, propose une…"
+description_auto: true
 locale: "fr"
 published_date: "20 novembre 2024"
 Rubrique: "Featured · Presse"

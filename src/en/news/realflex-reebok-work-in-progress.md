@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "RealFlex — Reebok Work in progress"
+description: "The designer exercised various sculptural experiments taking inspiration from the Real-Flex sole’s “hidden art” aspects, resulting in a topographic…"
+description_auto: true
 locale: "en"
 published_date: "July 23, 2011"
 Rubric: "Events"

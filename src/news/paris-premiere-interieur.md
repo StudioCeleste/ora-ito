@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Paris Première — Interieur"
+description: "Des décors hallucinants, des maisons d’hôtes de charme, des trouvailles choc, sans oublier la désormais fameuse séquence “relooking”: Intérieurs, c’est LE…"
+description_auto: true
 locale: "fr"
 published_date: "22 janvier 2013"
 Rubrique: "Presse"

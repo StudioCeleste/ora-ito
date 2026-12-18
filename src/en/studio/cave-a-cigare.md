@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Cigar humidor"
+description: "Cigar humidor — accessories, designed by Ora-ïto for Christofle (2009). Faithful to its philosophy, Ora-ïto designs a collection with a very studied…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Christofle"

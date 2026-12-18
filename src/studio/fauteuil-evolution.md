@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Fauteuil Evolution"
+description: "Fauteuil Evolution — mobilier, design Ora-ïto pour Zanotta (2007). Un fauteuil plus que complet, comme si l’on avait pris toutes les options pour le rendre…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Zanotta"

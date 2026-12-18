@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Louïse"
+description: "Louïse, gamme Protection — design Ora-ïto. Les motifs utilisés sur les étuis de protection (Organic, Padding) s’inspirent des architectures d’Ora-ïto, de…"
+description_auto: true
 locale: "fr"
 Gamme: "Protection"
 year: "2013"
@@ -75,7 +77,7 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2013/10/LOUISE-organic-GS4_0025_Calqu0-CUIR-noir.png"
   - "https://www.ora-ito.com/wp-content/uploads/2013/10/LOUISE-organic-GS4_0053_Calqu0-CUIR-noir.png"
 ---
-<p class="lede">Les motifs utilisés sur les étuis de protection (Organic, Padding) s’inspirent des architectures d’Ora ïto, de ses meubles, de ses revêtements muraux de chambre d’hôtel… La variété des matières utilisée confère à la collection un aspect transgénérationnel. Le soin tout particulier apporté aux finitions classe ces produits high-tech dans la gamme des meilleures pièces de design contemporain.</p>
+<p class="lede">Les motifs utilisés sur les étuis de protection (Organic, Padding) s’inspirent des architectures d’Ora-ïto, de ses meubles, de ses revêtements muraux de chambre d’hôtel… La variété des matières utilisée confère à la collection un aspect transgénérationnel. Le soin tout particulier apporté aux finitions classe ces produits high-tech dans la gamme des meilleures pièces de design contemporain.</p>
 <div class="desc"><ul>
 <li>Motif Organic effet matelassé</li>
 <li>Design ultra fin et protection optimale</li>

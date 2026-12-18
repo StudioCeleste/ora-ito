@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Arrow — GVM La Civilità Del Marmo"
+description: "Avec cette pièce unique, créée pour Carrare, le travail visionnaire d’Ora-ïto cible le point d’intersection entre architecture, design et sculpture. Flèche…"
+description_auto: true
 locale: "fr"
 published_date: "24 février 2012"
 Rubrique: "Événements"

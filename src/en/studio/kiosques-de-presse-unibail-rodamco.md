@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Press kiosks"
+description: "Press kiosks — architecture, designed by Ora-ïto for Unibail-Rodamco (2011). The largest shopping centers equipped with the most beautiful press kiosks with…"
+description_auto: true
 locale: "en"
 category: "Architecture"
 brand: "Unibail-Rodamco"
@@ -11,8 +13,8 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/Unibail_3_1960x1120.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/Unibail_4_1960x1120.jpg"
 ---
-<p style="text-align: justify;">The largest shopping centers equipped with the most beautiful press kiosks with Ora ïto Unibail-Rodamco and Mediakiosk, a subsidiary of Presstalis (formerly NMPP) have launched an original initiative by bringing together three major protagonists of contemporary design (Ora ïto, Patrick Jouin and Matthieu Paillard) to design a completely new press kiosk model, which is intended to be installed in the largest shopping centers of the Unibail-Rodamco group. The latter is notably the owner and manager of Quatre Temps, Forum des Halles, Vélizy 2, Parly 2, Carré Sénart and Lyon Part-Dieu.</p>
-<p style="text-align: justify;">Ora ïto’s project was chosen for its innovative creative gesture, which revisits this classic of the French urban landscape; it creates an effect of surprise which fully participates in the experience of a shopping trip.</p>
+<p style="text-align: justify;">The largest shopping centers equipped with the most beautiful press kiosks with Ora-ïto Unibail-Rodamco and Mediakiosk, a subsidiary of Presstalis (formerly NMPP) have launched an original initiative by bringing together three major protagonists of contemporary design (Ora-ïto, Patrick Jouin and Matthieu Paillard) to design a completely new press kiosk model, which is intended to be installed in the largest shopping centers of the Unibail-Rodamco group. The latter is notably the owner and manager of Quatre Temps, Forum des Halles, Vélizy 2, Parly 2, Carré Sénart and Lyon Part-Dieu.</p>
+<p style="text-align: justify;">Ora-ïto’s project was chosen for its innovative creative gesture, which revisits this classic of the French urban landscape; it creates an effect of surprise which fully participates in the experience of a shopping trip.</p>
 <p class="feat-p">“An instantly identifiable design, wide open, soft and clear. A true “object”, we have favored simplified lines, a softened silhouette”</p>
 The Jury was composed of the following personalities:
 • Jean-Paul Abonnenc, Managing Director of Mediakiosk

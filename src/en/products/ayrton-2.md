@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ayrton"
+description: "Ayrton — design Ora-ïto. Designed like an audio headset pictogram, the Ayrtön headset lends itself to all customizations. Its multiple colors, its…"
+description_auto: true
 locale: "en"
 Range: "Audio"
 year: "2013"

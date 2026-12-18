@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ita"
+description: "Ita — design Ora-ïto. Variation of the Folio Louïse case. Quilted effect padding pattern Ultra-thin design Perfectly matches the lines of your mobile Access…"
+description_auto: true
 locale: "en"
 Range: "Protection"
 year: "2015"

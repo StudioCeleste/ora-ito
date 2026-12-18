@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Aubecq — 5PLY"
+description: "En 2011, Aubecq invite Ora-ïto et lui propose de designer une série d’ustensiles haut de gamme alliant deux technologies «exclusives» d’AUBECQ le CNC…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 10, 2012"
 project_tag: "Studio"
 gallery:

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Tao"
+description: "Tao — design Ora-ïto. Little brother of the Gïotto, the Täo in-ear headphones are elegant and modern. Its woven cable matches all clothing styles. It is the…"
+description_auto: true
 locale: "en"
 Range: "Audio"
 year: "2013"

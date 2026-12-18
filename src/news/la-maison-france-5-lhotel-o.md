@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "La maison France 5 - L'hotel O"
+description: "Salles de bains, salons, chambres ou cuisines bénéficient des métamorphoses les plus audacieuses grâce à l’imagination et au savoir-faire de spécialistes.…"
+description_auto: true
 locale: "fr"
 published_date: "8 février 2013"
 Rubrique: "Presse"

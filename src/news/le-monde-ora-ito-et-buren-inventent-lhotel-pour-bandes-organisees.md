@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Le Monde — Ora-ïto et Buren inventent l'hôtel pour \"bandes organisées\""
+description: "Serti de la tour Eiffel, du centre commercial Beaugrenelle et de la Seine, le nouvel hôtel parisien signé Ora-ïto est immanquable grâce à ses zébrures…"
+description_auto: true
 locale: "fr"
 published_date: "2 décembre 2017"
 Rubrique: "Presse"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "L'appartement modulable d'Ora ïto"
+description: "Un rez-de-chaussée sur cour pavée dans un authentique hôtel particulier du Marais. Sous les poutres classées du XVIIe siècle, un paravent japonais à la…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 9, 2010"
 Rubric: "Press"
 project_tag: "Studio"

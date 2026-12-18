@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Set 5 ustensiles avec support"
+description: "Set 5 ustensiles avec support — art de la table, design Ora-ïto pour Guzzini (2013). Le kit d'ustensiles de cuisine avec base est composé de cinq…"
+description_auto: true
 locale: "fr"
 category: "Art de la table"
 brand: "Guzzini"

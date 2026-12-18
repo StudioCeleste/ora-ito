@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Officiel Art — Entretien avec Jérome Sans au MAMO"
+description: "Qui a peur d’Ora-ïto ? Entretien d’Ora-ïto avec Jérôme Sans sur le toit de la Cité Radieuse à Marseille, Août 2012 Jérôme Sans : Vous êtes arrivé comme un…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 29, 2012"
 Rubric: "Press"
 project_tag: "MAMO"

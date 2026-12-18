@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Intersection — Ora ïto"
+description: "EVO est un condensé de 400 ans de mobilité urbaine. Son design hybride est la mutation génétique du premier véhicule mobile et d’une voiture d’aujourd’hui…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 13, 2010"
 Rubric: "Press"
 project_tag: "Studio"

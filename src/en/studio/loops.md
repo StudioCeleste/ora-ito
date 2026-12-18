@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Loops"
+description: "Loops — furniture, designed by Ora-ïto for Dunlopillo (2012). Loops, the convertible sofa with a very contemporary design. In the blink of an eye, the seat…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Dunlopillo"
@@ -17,4 +19,4 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/73.jpg"
 ---
 <p style="text-align: justify;">Loops, the convertible sofa with a very contemporary design. In the blink of an eye, the seat tilts to allow two people to curl up. This XL sofa provides great conviviality by offering a good number of seats.</p>
-<p style="text-align: justify;">By creating a line of “new generation” seats for Dunlopillo, Ora-Ito wanted to invent a modular and easy-to-use collection: sofa, lounge, pouf, convertible devoid of any complex handling. From small to large interiors, models that suit all lifestyles.</p>
+<p style="text-align: justify;">By creating a line of “new generation” seats for Dunlopillo, Ora-ïto wanted to invent a modular and easy-to-use collection: sofa, lounge, pouf, convertible devoid of any complex handling. From small to large interiors, models that suit all lifestyles.</p>

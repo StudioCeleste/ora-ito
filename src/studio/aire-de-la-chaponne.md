@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Aire de La Chaponne"
+description: "Aire de La Chaponne — architecture, design Ora-ïto pour Elior (2012). Le bâti et ses abords sont conçus comme une seule et même entité. Le message délivré…"
+description_auto: true
 locale: "fr"
 category: "Architecture"
 brand: "Elior"

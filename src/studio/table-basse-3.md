@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Table basse Ora-Gami"
+description: "Table basse Ora-Gami — mobilier, design Ora-ïto pour Steiner (2010). Table basse “double skin” constituée de deux feuilles matériellement distinctes…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Steiner"

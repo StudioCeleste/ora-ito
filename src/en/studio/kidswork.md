@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Kids@Work"
+description: "Kids@Work — furniture, designed by Ora-ïto for Habitat (2008). This desk was specially designed for budding designers, artists and thinkers! Its molded…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Habitat"

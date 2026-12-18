@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Shooting avec Karl Lagerfeld"
+description: "Shooting avec Karl Lagerfeld au Studio 7L pour le lancement de Technikart US."
+description_auto: true
 locale: "fr"
 published_date: "8 juillet 2011"
 Rubrique: "Événements"

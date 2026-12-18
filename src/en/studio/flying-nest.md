@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Flying Nest"
+description: "Flying Nest — architecture, designed by Ora-ïto for AccorHotels (2018). “FLYING NEST” the new concept of nomadic and ephemeral accommodation from…"
+description_auto: true
 locale: "en"
 category: "Architecture"
 brand: "AccorHotels"
@@ -22,10 +24,10 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2018/12/Accor_01_1960x1120.jpg"
 ---
 <p class="feat-p">“FLYING NEST”
-the new concept of nomadic and ephemeral accommodation from AccorHotels designed by Ora ïto is established in Avoriaz 1800</p>
+the new concept of nomadic and ephemeral accommodation from AccorHotels designed by Ora-ïto is established in Avoriaz 1800</p>
 <b>accommodation at the foot of the slopes, a unique experience in the heart of nature and an exceptional view, we rush to discover the new ephemeral flying nest concept designed by ora ïto.</b>
 
-An ambitious idea and an inspired designer, this is the Flying Nest cocktail: offering mobile and unusual accommodation from fully furnished containers with all the comfort of a cozy room, which does not alter the natural landscape and has a low environmental impact. It is Ora-Ïto, one of the most renowned designers of his generation, who signed the eco-design of these rooms using raw and natural materials.
+An ambitious idea and an inspired designer, this is the Flying Nest cocktail: offering mobile and unusual accommodation from fully furnished containers with all the comfort of a cozy room, which does not alter the natural landscape and has a low environmental impact. It is Ora-ïto, one of the most renowned designers of his generation, who signed the eco-design of these rooms using raw and natural materials.
 
 <b>unusual accommodation but not only that…!</b>
 

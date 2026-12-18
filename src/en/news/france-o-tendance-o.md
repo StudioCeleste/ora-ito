@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "France Ô — Tendance O"
+description: "Magazine hebdomadaire consacré aux tendances: mode, design, art de vivre, gastronomie & culture."
+description_auto: true
 locale: "en"
 published_date: "February 7, 2013"
 Rubric: "Press"

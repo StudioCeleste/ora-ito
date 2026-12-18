@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Fauteuil Dune"
+description: "Fauteuil Dune — mobilier, design Ora-ïto pour Frighetto (2007). Le fauteuil Dune pour la célèbre maison d‘édition italienne Frighetto prend une dimension…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Frighetto"

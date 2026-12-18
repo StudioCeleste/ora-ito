@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Les Inrockuptibles — Identités Fortes"
+description: "Ora-ïto, l'utopiste L’architecte-designer vient d’acquérir le gymnase du toit de la Cité radieuse pour en faire un centre d’art. Un projet rêvé. Retour…"
+description_auto: true
 locale: "fr"
 published_date: "22 janvier 2013"
 Rubrique: "Presse"

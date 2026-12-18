@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Brick"
+description: "Brick — technologie, design Ora-ïto pour LaCie (2006). Un design amusant totalement inédit. Le nouveau disque dur Brick exprime la gaieté dans un disque dur…"
+description_auto: true
 locale: "fr"
 category: "Technologie"
 brand: "LaCie"

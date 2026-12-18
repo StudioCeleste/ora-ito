@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Officiel Art — Entretien avec Jérome Sans au MAMO"
+description: "Qui a peur d’Ora-ïto ? Entretien d’Ora-ïto avec Jérôme Sans sur le toit de la Cité Radieuse à Marseille, Août 2012 Jérôme Sans : Vous êtes arrivé comme un…"
+description_auto: true
 locale: "fr"
 published_date: "29 novembre 2012"
 Rubrique: "Presse"
@@ -102,7 +104,7 @@ O.I.: La lévitation, la voltige, la légèreté, défier les lois de la gravit�
 
 J.S.: Quel est donc ce projet culturel que vous allez développer sur le toit ?
 
-O.I.: Ce lieu est une plateforme parfaite pour faire des expositions. Le projet de la Cité radieuse de Le Corbusier était de créer une « ville verticale » avec des commerces, un hôtel, des boutiques, tout un système communautaire ; ce qui était en accord avec l'époque, mais aussi déjà très avant-gardiste, et visionnaire. Ce qui m'intéresse dans ce bâtiment, c'est de l'investir en utilisant tous les outils actuels, le transposer à notre époque. Comment Le Corbusier aurait fait évoluer ce lieu ? Aujourd’hui, le gymnase au sommet est devenu obsolète. Je souhaite le transformer en lieu d'exposition, en investissant l'ensemble de la terrasse, et ceci en symbiose avec la copropriété. Donner un rendez-vous chaque année, qui permette de créer un dialogue entre les oeuvres et l'architecture, grâce à différents artistes.
+O.I.: Ce lieu est une plateforme parfaite pour faire des expositions. Le projet de la Cité radieuse de Le Corbusier était de créer une « ville verticale » avec des commerces, un hôtel, des boutiques, tout un système communautaire ; ce qui était en accord avec l'époque, mais aussi déjà très avant-gardiste, et visionnaire. Ce qui m'intéresse dans ce bâtiment, c'est de l'investir en utilisant tous les outils actuels, le transposer à notre époque. Comment Le Corbusier aurait fait évoluer ce lieu ? Aujourd’hui, le gymnase au sommet est devenu obsolète. Je souhaite le transformer en lieu d'exposition, en investissant l'ensemble de la terrasse, et ceci en symbiose avec la copropriété. Donner un rendez-vous chaque année, qui permette de créer un dialogue entre les œuvres et l'architecture, grâce à différents artistes.
 
 J.S.:La première invitation a été donnée à Xavier Veilhan, qui va réaliser un projet spécifique, en lien avec son histoire et son fonctionnement…
 

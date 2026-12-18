@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Les Echos.fr — Le design pour améliorer et simplifier le quotidien"
+description: "Le parfum Idylle de Guerlain Une marque du patrimoine français que j’ai voulu inscrire dans la modernité sans la trahir. Je me suis inspiré de la forme des…"
+description_auto: true
 locale: "fr"
 published_date: "10 décembre 2014"
 Rubrique: "Presse"

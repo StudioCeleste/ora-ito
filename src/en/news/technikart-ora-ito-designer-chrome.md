@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "TECHNIKART — Ora-ïto, designer chromé"
+description: "Par Laurence Rémila Cette année 2020 sera-t-elle celle des nouvelles mobilités ? On pense bien sûr au Covid-19, mais aussi à la montée de l'écologie, à la…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "June 12, 2020"
 Rubric: "Press"
 project_tag: "Studio"

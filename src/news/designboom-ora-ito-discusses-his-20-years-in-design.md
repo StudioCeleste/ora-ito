@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Designboom — Ora ïto discusses his 20 years in design"
+description: "With a career spanning over 20 years, french designer Ora-ïto leads a multidisciplinary studio that has gone from telephones to architecture, from furniture…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "30 novembre 2016"
 Rubrique: "Événements"
 project_tag: "Ora ïto"

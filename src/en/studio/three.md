@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Three"
+description: "Three — cosmetic, designed by Ora-ïto for Adidas (2003). For the 3-striped brand, Ora-ïto designed a pebble-shaped bottle that stands out with its atypical…"
+description_auto: true
 locale: "en"
 category: "Cosmetic"
 brand: "Adidas"

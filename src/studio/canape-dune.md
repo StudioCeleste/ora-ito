@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Canapé Dune"
+description: "Canapé Dune — mobilier, design Ora-ïto pour Frighetto (2007). Canapé modulable dans divers éléments: modules droite et gauche dans différentes tailles…"
+description_auto: true
 locale: "fr"
 category: "Mobilier"
 brand: "Frighetto"

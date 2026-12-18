@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Concept for Wallpaper and Reebok with LG HI-MACS®"
+description: "Never mind the upper of Reebok’s RealFlex shoe for Ora-ïto, the interest lies all in the sole. The sole is the most beautiful part of a trainer, says…"
+description_auto: true
 locale: "en"
 published_date: "August 18, 2011"
 project_tag: "Studio"

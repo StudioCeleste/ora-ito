@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "LE MONDE — Invader inonde Marseille de ses créatures"
+description: "Le plus célèbre des street-artistes français a installé sa base au MAMO, le centre d’art posé sur le toit de la Cité radieuse. C’est une invasion éclair…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 5, 2021"
 Rubric: "Press"
 project_tag: "MAMO"

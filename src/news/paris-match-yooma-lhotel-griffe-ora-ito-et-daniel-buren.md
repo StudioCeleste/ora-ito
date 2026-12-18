@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Paris Match — Yooma, l’hôtel griffé Ora Ïto et Daniel Buren"
+description: "Le plus jeune a réalisé le design avec la collaboration artistique de son mentor. A Paris, le Yooma joue sur une esthétique et une architecture innovantes.…"
+description_auto: true
 locale: "fr"
 published_date: "2 décembre 2017"
 Rubrique: "Presse"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Votive"
+description: "Votive — art de la table, design Ora-ïto pour Christofle (2011). Avec cette collection au nom divinatoire, Ora-ïto renoue subtilement avec l’antiquité, et…"
+description_auto: true
 locale: "fr"
 category: "Art de la table"
 brand: "Christofle"

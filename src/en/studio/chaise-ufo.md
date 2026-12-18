@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "UFO chair"
+description: "UFO chair — furniture, designed by Ora-ïto for Vondom (2015). The collection is the result of “genetic mutation experiments” between the iconic languages…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Vondom"

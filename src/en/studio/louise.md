@@ -1,10 +1,12 @@
 ---
 layout: project.njk
 title: "Louise"
+description: "Louise — accessories, designed by Ora-ïto (2014). View the collection The patterns used on the protective cases (Organic, Padding) are inspired by Ora-ïto's…"
+description_auto: true
 locale: "en"
 category: "Accessories"
-brand: "Ora ïto"
-collection: "Ora ïto"
+brand: "Ora-ïto"
+collection: "Ora-ïto"
 year: "2014"
 gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/10/Louïse_1_1960x1120.jpg"
@@ -15,7 +17,7 @@ gallery:
 ---
 <p class="feat-p">Red Dot Design Award Winner 2014</p>
 <a href="http://www.ora-ito.com//mobility/" title="Voir la collection Mobility">View the collection</a>
-<p style="text-align: justify;">The patterns used on the protective cases (Organic, Padding) are inspired by Ora ïto's architecture, its furniture, its hotel room wall coverings, etc. The variety of materials used gives the collection a transgenerational aspect. The particular care given to the finishes places these high-tech products in the range of the best pieces of contemporary design.</p>
+<p style="text-align: justify;">The patterns used on the protective cases (Organic, Padding) are inspired by Ora-ïto's architecture, its furniture, its hotel room wall coverings, etc. The variety of materials used gives the collection a transgenerational aspect. The particular care given to the finishes places these high-tech products in the range of the best pieces of contemporary design.</p>
 <ul>
 <li>Organic quilted effect pattern</li>
 <li>Ultra-thin design and optimal protection</li>

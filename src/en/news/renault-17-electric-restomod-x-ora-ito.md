@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Renault 17 electric restomod x Ora ïto est une réinterprétation sculpturale du modèle né en 1971"
+description: "Basé sur l’emblématique coupé sportif Renault 17, R17 electric restomod x Ora-ïto est une réinterprétation sculpturale de ce modèle né en 1971. Des…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "October 3, 2024"
 Rubric: "Featured"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Daniel Buren et Ora ïto au MAMO — Un film de Gilles Coudert"
+description: "Version courte. Extrait du film de Gilles Coudert © 2014 a.p.r.e.s production"
+description_auto: true
 locale: "fr"
 published_date: "3 septembre 2014"
 Rubrique: "Événements"

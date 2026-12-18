@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ora-Gami coffee table"
+description: "Ora-Gami coffee table — furniture, designed by Ora-ïto for Steiner (2010). “Double skin” coffee table made up of two materially distinct sheets allowing…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Steiner"

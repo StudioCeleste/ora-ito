@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Helëne"
+description: "Helëne, gamme Protection — design Ora-ïto. Déclinaison de l’étui Folio Louïse. Motif Padding ou Organic effet matelassé Design ultra fin et protection…"
+description_auto: true
 locale: "fr"
 Gamme: "Protection"
 year: "2013"

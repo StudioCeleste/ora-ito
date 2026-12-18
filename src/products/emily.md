@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Emïly"
+description: "Emïly, gamme Audio — design Ora-ïto. Conçue dans des matières utilisées dans l’architecture d’intérieur, l’enceinte Bluetooth nomade s’intègre parfaitement…"
+description_auto: true
 locale: "fr"
 Gamme: "Audio"
 year: "2013"

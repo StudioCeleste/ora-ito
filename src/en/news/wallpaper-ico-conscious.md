@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Wallpaper* — Ico Conscious"
+description: "Ora-ïto champions an Italian stalwart. As a tribute to the legendary Ico Parisi and his discreet, sensual shapes, French designer Ora-ïto has collaborated…"
+description_auto: true
 locale: "en"
 published_date: "August 1, 2016"
 Rubric: "Press"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Energizing Oxygen"
+description: "Energizing Oxygen — packaging, designed by Ora-ïto for Ogo (2000). The shape of the Ogo bottle: the meeting of the content and the container, this is the…"
+description_auto: true
 locale: "en"
 category: "Packaging"
 brand: "Ogo"

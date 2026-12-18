@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Raphael"
+description: "Raphael — design Ora-ïto. The Raphaël USB cable is a charging and synchronization cable via USB port. Matched with the Mïcha mains charger and the Teö…"
+description_auto: true
 locale: "en"
 Range: "Charge"
 year: "2013"

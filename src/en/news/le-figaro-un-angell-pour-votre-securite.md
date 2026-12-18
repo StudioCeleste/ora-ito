@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "LE FIGARO — Un Angell pour votre sécurité"
+description: "Feux hyperboliques, frein stop, clignotants... Le petit bijou d’Ora-ïto regorge d’outils pour assurer l’intégrité du vélo comme de son utilisateur. Les fées…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "March 8, 2021"
 Rubric: "Featured · Press"
 project_tag: "Studio"

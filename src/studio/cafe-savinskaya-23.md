@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Café Savvinskaya 23"
+description: "Café Savvinskaya 23 — prototype, design Ora-ïto pour Moscow Design Week (2012). Le designer Ora-ïto revient à Moscou pour préparer un projet spécial pour la…"
+description_auto: true
 locale: "fr"
 category: "Prototype"
 brand: "Moscow Design Week"
@@ -10,6 +12,6 @@ gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/1103.jpg"
   - "https://www.ora-ito.com/wp-content/uploads/2014/01/259.jpg"
 ---
-<p style="text-align: justify;">The designer Ora-Ito is visiting Moscow once more so as to prepare something special for Moscow Design Week again. This year, the designer will present the project Café SAVVINSKAYA 23 named after the center of modern design, where it will be located. Its opening is scheduled for November 2012. However, the visitors of MDW have a chance to see the prototype of the bar a month earlier.</p>
-<p style="text-align: justify;">The object of art features flexibility of lines and futuristic shapes, so typical of the author. Bright colors magnetize a viewer and do not let him off, causing thoughts about extraterrestrial civilizations and their penetration into our own reality.</p>
-<p style="text-align: justify;">From 11 to 16 of October, Moscow Design Week 2011 proves its status of the most important design event in Russia in its widest sense: from graphic, interior and fashion design to industrial and architectural design.</p>
+<p style="text-align: justify;">Le designer Ora-ïto revient à Moscou pour préparer un projet spécial pour la Moscow Design Week. Il y présente le Café Savvinskaya 23, qui porte le nom du centre de design contemporain où il sera installé. L’ouverture est prévue en novembre 2012, mais les visiteurs de la Moscow Design Week peuvent découvrir le prototype du bar un mois plus tôt.</p>
+<p style="text-align: justify;">L’objet joue sur la souplesse des lignes et les formes futuristes propres à son auteur. Ses couleurs vives captent le regard et ne le lâchent plus, évoquant des civilisations extraterrestres venues se glisser dans notre réalité.</p>
+<p style="text-align: justify;">Du 11 au 16 octobre, la Moscow Design Week confirme son statut de premier événement de design en Russie, du graphisme, de l’architecture intérieure et de la mode au design industriel et à l’architecture.</p>

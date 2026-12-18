@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Olivier Mosset, \"Untitled\""
+description: "DU 7 JUILLET AU 30 SEPTEMBRE 2018 Inauguré à l’initiative du designer Ora-ïto en 2013 avec une exposition de l’artiste Xavier Veilhan suivie de quatre…"
+description_auto: true
 locale: "fr"
 published_date: "18 juillet 2018"
 Rubrique: "Événements"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Technikart — Dan Graham, l’expo du mois"
+description: "La phénoménologie des perceptions qui lient les êtres vivants entre eux et à leur environnement est son dada. Figure colossale de l’art contemporain…"
+description_auto: true
 locale: "fr"
 published_date: "16 septembre 2015"
 Rubrique: "Presse"

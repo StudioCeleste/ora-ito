@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "BFMTV — Le bat-signal illuminera le ciel de Marseille tout l’été"
+description: "Le bat signal s’est déclenché vendredi soir dans le ciel de marseille. Il s’agit d’une installation de l’artiste californien Alex Israël. Il est l’invité du…"
+description_auto: true
 locale: "fr"
 published_date: "8 juillet 2019"
 Rubrique: "Presse"

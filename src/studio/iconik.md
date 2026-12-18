@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Iconik"
+description: "Iconik — packaging, design Ora-ïto pour Heineken (2006). Iconik En 2006, Heineken sollicite de nouveau Ora-ïto pour imaginer l’évolution du premier…"
+description_auto: true
 locale: "fr"
 category: "Packaging"
 brand: "Heineken"

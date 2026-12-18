@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "L'Officiel — L’exposition la plus cool de l’été est à Marseille"
+description: "Un lieu hors du commun Le MaMo, acronyme pour « Marseille Modulor », est un chef-d’oeuvre architectural imaginé par Ora-ïto. Cet espace de création…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "June 24, 2019"
 Rubric: "Press"
 project_tag: "MAMO"

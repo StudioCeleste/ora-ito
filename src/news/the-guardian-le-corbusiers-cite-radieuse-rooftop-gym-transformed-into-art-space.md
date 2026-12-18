@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "The Guardian — Le Corbusier's Cité Radieuse rooftop gym transformed into art space"
+description: "The roof terrace of Le Corbusier's Cité Radieuse apartment building, completed in 1953, has long been the symbol of the sun-drenched ideal of Mediterranean…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "1 avril 2013"
 Rubrique: "Presse"
 project_tag: "MAMO"

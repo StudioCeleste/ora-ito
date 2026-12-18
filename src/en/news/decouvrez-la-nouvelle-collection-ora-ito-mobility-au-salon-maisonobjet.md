@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Découvrez la nouvelle collection Ora-ïto au salon Maison&Objet"
+description: "Du 5 au 9 septembre 2014, Ora-ïto vous invite à découvrir la nouvelle collection en bois Marotte au salon Maison&Objet. Salon Maison&Objet Parc des…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 2, 2014"
 Rubric: "Press"
 project_tag: "Ora ïto"

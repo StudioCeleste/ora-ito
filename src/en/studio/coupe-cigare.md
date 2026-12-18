@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Cigar Cup"
+description: "Cigar Cup — accessories, designed by Ora-ïto for Christofle (2009). Faithful to its philosophy, Ora-ïto designs a collection with a very studied simplicity…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Christofle"

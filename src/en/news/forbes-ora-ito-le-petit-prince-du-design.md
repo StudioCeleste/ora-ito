@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "FORBES — Ora ïto, le petit prince du design"
+description: "Ora-ïto, le designer qui voit l'Homme dans les objets Il y a vingt ans, il piratait les plus grandes marques du monde. Aujourd'hui, il travaille avec elles.…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 5, 2021"
 Rubric: "Featured · Press"
 project_tag: "Ora ïto"

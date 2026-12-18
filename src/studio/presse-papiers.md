@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Presse-Papier"
+description: "Presse-Papier — accessoires, design Ora-ïto pour Christofle (2011). Avec cette collection au nom divinatoire, Ora-ïto renoue subtilement avec l’antiquité…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Christofle"

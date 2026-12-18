@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Collection Oragami — Steiner"
+description: "Le designer français s’empare de l’héritage Steiner pour signer une sculpturale collection de mobilier, renouant avec l’esprit futuriste de la fin des…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "April 15, 2011"
 project_tag: "Studio"
 gallery:

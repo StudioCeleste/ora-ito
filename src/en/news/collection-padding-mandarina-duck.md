@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Collection Padding — Mandarina Duck"
+description: "Avec un clin d’oeil à l’univers de l’ameublement pour s’inspirer de ses techniques d’industrialisation et un courant essentiellement géométrique dans les…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 28, 2011"
 project_tag: "Studio"
 gallery:

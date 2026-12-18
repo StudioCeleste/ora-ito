@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Ora ïto signe un flagship pour Lancaster"
+description: "Antre minéral Le challenge était de taille pour l’énergique Ora-ïto. trouver l’identité architecturale de la marque de maroquinerie Lancaster. Et par après…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "July 28, 2013"
 Rubric: "Press"
 project_tag: "Studio"

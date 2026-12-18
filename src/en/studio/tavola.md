@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Tavola"
+description: "Tavola — furniture, designed by Ora-ïto for Zeritalia (2009). The Tavola coffee table for Zeritalia creates a breathtaking optical illusion thanks to…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Zeritalia"

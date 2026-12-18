@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "My X-8"
+description: "My X-8 — technology, designed by Ora-ïto for Sagem (2005). The My X-8 harmoniously combines polished white metal and brushed steel materials with rounded…"
+description_auto: true
 locale: "en"
 category: "Technology"
 brand: "Sagem"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Hack-Mac"
+description: "Hack-Mac — technology, designed by Ora-ïto for Virtual Products (1999). The Hack-Mac is an I-Book whose design has been hacked to suit hackers of a future…"
+description_auto: true
 locale: "en"
 category: "Technology"
 brand: "Virtual Products"

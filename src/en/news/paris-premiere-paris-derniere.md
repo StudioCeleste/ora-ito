@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Paris Première — Paris Dernière"
+description: "Le road movie de la nuit de Paris Première ! A Paris, les occasions de ne pas fermer l'oeil sont légion. Fin connaisseur de la vie parisienne, amateur de…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "December 1, 2012"
 Rubric: "Press"
 gallery:

@@ -1,10 +1,12 @@
 ---
 layout: project.njk
-title: "Ayrton"
+title: "Ayrtön headphones"
+description: "Ayrtön headphones — technology, designed by Ora-ïto (2014). View the collection Designed like an audio headset pictogram, the Ayrtön headset lends itself to…"
+description_auto: true
 locale: "en"
 category: "Technology"
-brand: "Ora ïto"
-collection: "Ora ïto"
+brand: "Ora-ïto"
+collection: "Ora-ïto"
 year: "2014"
 gallery:
   - "https://www.ora-ito.com/wp-content/uploads/2014/04/Ayrton_Final_2_1960x1120.jpg"

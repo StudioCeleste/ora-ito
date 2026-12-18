@@ -1,0 +1,93 @@
+{#- Balises SEO communes à toutes les pages. Lit : title, description, locale, gallery, image, layout, brand, year, category, published_date. -#}
+{%- set lang = locale or 'fr' -%}
+{%- set fullTitle = { seo_title: seo_title, title: title, brand: brand, layout: layout, locale: lang } | seoTitle -%}
+{%- set selfUrl = page.url | cleanUrl -%}
+{%- set otherRaw = page.url | altUrl(lang) -%}
+{%- set otherUrl = otherRaw | cleanUrl if otherRaw else '' -%}
+{%- set frUrl = (otherUrl if lang == 'en' else selfUrl) -%}
+{%- set enUrl = (selfUrl if lang == 'en' else otherUrl) -%}
+{%- set img = image or (gallery[0] if gallery and gallery.length else site.ogImage) -%}
+{%- set desc = description | default('') | striptags | trim -%}
+<title>{{ fullTitle }}</title>
+{%- if desc %}
+<meta name="description" content="{{ desc }}"/>
+{%- endif %}
+{#- Page anglaise dont le texte est encore en français : on renvoie Google vers la version française. -#}
+{%- set otherLang = (content_lang and content_lang != lang and otherUrl) -%}
+<link rel="canonical" href="{{ site.url }}{{ seo_canonical | cleanUrl if seo_canonical else (otherUrl if otherLang else selfUrl) }}"/>
+{%- if otherUrl and not otherLang and not seo_canonical %}
+<link rel="alternate" hreflang="fr" href="{{ site.url }}{{ frUrl }}"/>
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ enUrl }}"/>
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ frUrl }}"/>
+{%- endif %}
+<meta property="og:site_name" content="{{ site.name }}"/>
+<meta property="og:locale" content="{{ 'en_GB' if lang == 'en' else 'fr_FR' }}"/>
+<meta property="og:type" content="{{ 'article' if layout == 'article.njk' else 'website' }}"/>
+<meta property="og:title" content="{{ fullTitle }}"/>
+{%- if desc %}
+<meta property="og:description" content="{{ desc }}"/>
+{%- endif %}
+<meta property="og:url" content="{{ site.url }}{{ selfUrl }}"/>
+<meta property="og:image" content="{{ img }}"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="icon" href="/assets/favicon/favicon.jpg"/>
+{%- if layout == 'project.njk' %}
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": {{ title | json | safe }},
+  "url": "{{ site.url }}{{ selfUrl }}",
+  "inLanguage": "{{ lang }}",
+  {%- if desc %}"description": {{ desc | json | safe }},{% endif %}
+  {%- if year %}"dateCreated": "{{ year }}",{% endif %}
+  {%- if category %}"genre": {{ category | json | safe }},{% endif %}
+  {%- if brand %}"sourceOrganization": { "@type": "Organization", "name": {{ brand | json | safe }} },{% endif %}
+  {%- if gallery and gallery.length %}"image": {{ gallery | json | safe }},{% endif %}
+  "creator": { "@type": "Person", "name": "Ora-ïto", "url": "{{ site.url }}/" }
+}</script>
+{%- elif layout == 'article.njk' %}
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ title | json | safe }},
+  "url": "{{ site.url }}{{ selfUrl }}",
+  "inLanguage": "{{ lang }}",
+  {%- if desc %}"description": {{ desc | json | safe }},{% endif %}
+  {%- set iso = published_date | isoDate %}{% if iso %}"datePublished": "{{ iso }}",{% endif %}
+  {%- if gallery and gallery.length %}"image": {{ gallery | json | safe }},{% endif %}
+  "about": { "@type": "Person", "name": "Ora-ïto" },
+  "publisher": { "@type": "Organization", "name": "Studio Ora-ïto", "url": "{{ site.url }}/" }
+}</script>
+{%- elif selfUrl == '/' or selfUrl == '/en/' %}
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "{{ site.url }}/#studio",
+      "name": "Studio Ora-ïto",
+      "url": "{{ site.url }}/",
+      "logo": "{{ site.url }}/assets/logo/Logo-ORA-ITO%202024%20-%20Noir.png",
+      "foundingDate": "1998",
+      "address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR" },
+      "founder": { "@id": "{{ site.url }}/#ora-ito" }
+    },
+    {
+      "@type": "Person",
+      "@id": "{{ site.url }}/#ora-ito",
+      "name": "Ora-ïto",
+      "alternateName": ["Ora Ito", "Ito Morabito"],
+      "jobTitle": "{{ 'Designer' if lang == 'en' else 'Designer' }}",
+      "nationality": "FR",
+      "worksFor": { "@id": "{{ site.url }}/#studio" }
+    },
+    {
+      "@type": "WebSite",
+      "name": "Ora-ïto",
+      "url": "{{ site.url }}/",
+      "inLanguage": ["fr", "en"],
+      "publisher": { "@id": "{{ site.url }}/#studio" }
+    }
+  ]
+}</script>
+{%- endif %}

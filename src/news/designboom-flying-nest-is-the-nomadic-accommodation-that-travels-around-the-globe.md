@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Designboom – Flying Nest is the nomadic accommodation that travels around the globe"
+description: "The project converts old shipping containers into mobile and sustainable guest living spaces that can be easily transported and re-assembled in any…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "19 décembre 2018"
 Rubrique: "Presse"
 project_tag: "Studio"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Dan Graham, Observatory / Playground, MAMO, Cité Radieuse, Marseille"
+description: "Pour son exposition au MaMo, Dan Graham a conçu une œuvre spécifique pour le toit-terrasse de la Cité radieuse à Marseille et disposé une autre qui rentre…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "September 28, 2015"
 Rubric: "Events"
 project_tag: "MAMO"

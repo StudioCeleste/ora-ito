@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "TCQVAR — Snack Art : spécial MAMO x Alex Israel"
+description: "Snack Art : spécial MAMO x Alex Israel Vendredi, sunset californien sur le toit de la Cité Radieuse avec la venue d’Alex Israel, artiste from Los Angeles…"
+description_auto: true
 locale: "fr"
 published_date: "8 juillet 2019"
 Rubrique: "Presse"

@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Exposition 2019 au MAMO — Alex Israel"
+description: "DU 8 JUIN AU 31 AOÛT 2019 L'artiste californien Alex Israel est le septième invité du MAMO après Xavier Veilhan, Daniel Buren, Dan Graham, Felice Varini…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "May 17, 2019"
 Rubric: "Events"
 project_tag: "MAMO"

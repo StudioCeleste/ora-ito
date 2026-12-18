@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Double Skin"
+description: "Double Skin — furniture, designed by Ora-ïto for Zeritalia (2009). Double Skin for Zeritalia is a combination of coffee tables which contrast and combine…"
+description_auto: true
 locale: "en"
 category: "Furniture"
 brand: "Zeritalia"

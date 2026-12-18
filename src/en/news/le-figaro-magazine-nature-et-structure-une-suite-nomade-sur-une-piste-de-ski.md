@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Le Figaro Magazine — Nature et Structure :  une suite nomade sur une piste de ski"
+description: "Plain-pied, bon œil... Allongé dans son lit, on active le store qui, tel un rideau de théâtre, s'ouvre au petit matin sur une représentation insolite, un…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "February 9, 2019"
 Rubric: "Press"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Vogue — Marxito, the first organic fast food restaurant by Thierry Marx & Ora-ïto"
+description: "Amidst the modernist, marshmallow pink decor dreamed up by Ora-ïto, head chef Thierry Marx re-wires our preconceptions of fast food. This gourmet sandwich…"
+description_auto: true
 locale: "en"
 published_date: "November 22, 2018"
 Rubric: "Press"

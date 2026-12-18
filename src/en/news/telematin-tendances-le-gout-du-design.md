@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Télématin Tendances — Le gout du design !"
+description: "Chroniqueuse : Sylvie Adigard Ora-ïto se lance dans le fast food avec Thierry Marx. Thierry Marx s’attaque au fast food. Le célèbre chef cuisinier se lance…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 13, 2018"
 Rubric: "Events"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "L'Officiel — L’exposition la plus cool de l’été est à Marseille"
+description: "Un lieu hors du commun Le MaMo, acronyme pour « Marseille Modulor », est un chef-d’œuvre architectural imaginé par Ora-ïto. Cet espace de création…"
+description_auto: true
 locale: "fr"
 published_date: "24 juin 2019"
 Rubrique: "Presse"
@@ -10,7 +12,7 @@ gallery:
 ---
 <strong>Un lieu hors du commun</strong>
 
-Le MaMo, acronyme pour « Marseille Modulor », est un chef-d’oeuvre architectural imaginé par Ora ïto. Cet espace de création artistique en plein ciel, historique et contemporain, propose une vue à 360° qui a immédiatement fait écho en Alex Israel. Il est vrai que l’image brute de la cité phocéenne et l’architecture brutaliste de Le Corbusier l’ont inspiré puisqu’il a vu en Marseille une nouvelle Gotham City. C’est tout naturellement sur le toit-terrasse, au sommet de la Cité Radieuse, que l’exposition du californien tient ainsi lieu. Avec sa salle en béton au toit voûté et sa terrasse à la vue impressionnante sur la ville, le MaMo s’impose comme le lieu idéal pour révéler ce parallèle et y installer deux nouvelles sculptures se réappropriant des objets iconiques de Batman.
+Le MaMo, acronyme pour « Marseille Modulor », est un chef-d’œuvre architectural imaginé par Ora ïto. Cet espace de création artistique en plein ciel, historique et contemporain, propose une vue à 360° qui a immédiatement fait écho en Alex Israel. Il est vrai que l’image brute de la cité phocéenne et l’architecture brutaliste de Le Corbusier l’ont inspiré puisqu’il a vu en Marseille une nouvelle Gotham City. C’est tout naturellement sur le toit-terrasse, au sommet de la Cité Radieuse, que l’exposition du californien tient ainsi lieu. Avec sa salle en béton au toit voûté et sa terrasse à la vue impressionnante sur la ville, le MaMo s’impose comme le lieu idéal pour révéler ce parallèle et y installer deux nouvelles sculptures se réappropriant des objets iconiques de Batman.
 
 <strong>Une exposition inédite</strong>
 
@@ -18,7 +20,7 @@ Impossible de ne pas associer Batman à ses mythiques accessoires, à l’instar
 
 <strong>Une synergie d’artistes visionnaires</strong>
 
-Si l’exposition s’annonce d’ores et déjà comme le succès de la saison, ce n’est pas uniquement grâce aux deux oeuvres installées. La raison la plus probante est sans aucun doute la collaboration d’artistes visionnaires. Prenez un écrin de la création contemporaine, le MaMo, conçu par un créatif touche-à-tout : Ora ïto. Ayant pour mission d’inventer le possible, il n’hésite pas à prendre des risques, inviter des artistes résolument dans l’air du temps et bâtir des ponts de rencontres. Ajoutez à cette équation la vision d’un jeune californien, Alex Israel, dont l’intérêt se porte sur la fascination du réel. à ses yeux, les accessoires de cinéma sont empreints de la trace de la « poussière d’étoile » d’Hollywood, leur conférant une qualité immatérielle, subliminale, proche de l’aura des readymade . C’est grâce à une même compréhension parfaite de notre système actuel, de l'industrie de l’art et de la manière dont nous cristallisons notre époque que la synergie entre les deux hommes ne pouvait que déboucher sur une pareille réussite. Un rendez-vous à ne pas manquer cet été.
+Si l’exposition s’annonce d’ores et déjà comme le succès de la saison, ce n’est pas uniquement grâce aux deux œuvres installées. La raison la plus probante est sans aucun doute la collaboration d’artistes visionnaires. Prenez un écrin de la création contemporaine, le MaMo, conçu par un créatif touche-à-tout : Ora ïto. Ayant pour mission d’inventer le possible, il n’hésite pas à prendre des risques, inviter des artistes résolument dans l’air du temps et bâtir des ponts de rencontres. Ajoutez à cette équation la vision d’un jeune californien, Alex Israel, dont l’intérêt se porte sur la fascination du réel. à ses yeux, les accessoires de cinéma sont empreints de la trace de la « poussière d’étoile » d’Hollywood, leur conférant une qualité immatérielle, subliminale, proche de l’aura des readymade. C’est grâce à une même compréhension parfaite de notre système actuel, de l'industrie de l’art et de la manière dont nous cristallisons notre époque que la synergie entre les deux hommes ne pouvait que déboucher sur une pareille réussite. Un rendez-vous à ne pas manquer cet été.
 
 <strong>Journaliste :</strong> Pauline Borgogno
 <strong>Photo :</strong> WE ARE CONTENT(S)

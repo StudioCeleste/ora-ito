@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "AD Intérieurs 2016 — Univers de collectionneurs"
+description: "Du 3 au 18 septembre 2016, 14 décorateurs s’invitent à la Monnaie de Paris et mettent en scène œuvres d’art, objets précieux et curiosités dans un espace à…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "August 29, 2016"
 Rubric: "Events"
 project_tag: "Studio"

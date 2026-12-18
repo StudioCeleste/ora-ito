@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Ouvre-Lettres"
+description: "Ouvre-Lettres — accessoires, design Ora-ïto pour Christofle (2011). Avec cette collection au nom divinatoire, Ora-ïto renoue subtilement avec l’antiquité…"
+description_auto: true
 locale: "fr"
 category: "Accessoires"
 brand: "Christofle"

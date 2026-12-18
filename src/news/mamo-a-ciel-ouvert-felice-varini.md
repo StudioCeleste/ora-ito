@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "MAMO — À ciel ouvert, Felice Varini"
+description: "Après Xavier Veilhan, Daniel Buren et Dan Graham, Felice Varini proposera du 2 juillet au 2 octobre prochain un corps à corps avec l’architecture de Le…"
+description_auto: true
 locale: "fr"
 published_date: "1 juillet 2016"
 Rubrique: "Événements"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "Tai Ping Edition Two"
+description: "Des couleurs à profusion, des lignes urbaines et des dédales géométriques. Des néons et des zestes d’architecture. Des histoires en relief et des puzzles en…"
+description_auto: true
 locale: "fr"
 published_date: "12 septembre 2016"
 project_tag: "Studio"

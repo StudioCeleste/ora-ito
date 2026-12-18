@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "One Line Tavolo"
+description: "One Line Tavolo — luminaire, design Ora-ïto pour Artemide (2005). Lampe de table, extension de gamme de la série One line. Elle utilise la nouvelle source à…"
+description_auto: true
 locale: "fr"
 category: "Luminaire"
 brand: "Artemide"

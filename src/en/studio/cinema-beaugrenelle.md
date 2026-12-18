@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Beaugrenelle Cinema"
+description: "Beaugrenelle Cinema — architecture, designed by Ora-ïto for Pathé (2013). Because a film is a journey, a constantly renewed experience, the Pathé cinemas…"
+description_auto: true
 locale: "en"
 category: "Architecture"
 brand: "Pathé"

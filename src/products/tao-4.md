@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Täo"
+description: "Täo, gamme Audio — design Ora-ïto. Petit frère du Gïotto, le casque intra-auriculaire Täo joue l’élégance, la modernité. Son câble tissé s’accorde à tous…"
+description_auto: true
 locale: "fr"
 Gamme: "Audio"
 year: "2013"

@@ -1,6 +1,8 @@
 ---
 layout: article.njk
 title: "La collection UFO de Vondom s'agrandit"
+description: "Trois nouvelles pièces arrivent pour compléter la gamme sculpturale UFO dessinée pour Vondom : un tabouret de bar, une chaise, et une table continuent…"
+description_auto: true
 locale: "fr"
 published_date: "23 novembre 2015"
 project_tag: "Studio"

@@ -1,6 +1,8 @@
 ---
 layout: project.njk
 title: "Clipboard"
+description: "Clipboard — accessories, designed by Ora-ïto for Christofle (2011). With this collection with a divinatory name, Ora-ïto subtly reconnects with antiquity…"
+description_auto: true
 locale: "en"
 category: "Accessories"
 brand: "Christofle"

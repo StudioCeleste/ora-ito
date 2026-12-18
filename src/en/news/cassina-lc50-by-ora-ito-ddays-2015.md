@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Cassina LC50 by Ora ïto — D'Days 2015"
+description: "LC50 by Ora-ïto Le projet d’Ora-ïto pour Cassina, à l’occasion des Designer’s Days, s’inscrit dans le programme LC50 en hommage à Le Corbusier. Ce projet…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "June 2, 2015"
 Rubric: "Events"
 project_tag: "Studio"

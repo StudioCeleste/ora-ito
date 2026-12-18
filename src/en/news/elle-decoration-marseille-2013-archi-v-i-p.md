@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "Elle Décoration — Marseille 2013 Archi V.I.P"
+description: "MAMO, l'autre MoMa de Ora-ïto toute l'année durant, Marseille-Provence 2013 accueille une déferlante d'événements culturels. L'architecture y tient la…"
+description_auto: true
 locale: "en"
+content_lang: "fr"
 published_date: "November 30, 2012"
 Rubric: "Press"
 project_tag: "MAMO"

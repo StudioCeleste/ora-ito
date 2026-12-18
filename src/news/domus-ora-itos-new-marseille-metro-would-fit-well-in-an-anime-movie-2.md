@@ -1,7 +1,10 @@
 ---
 layout: article.njk
 title: "DOMUS — Ora-ïto's new Marseille metro would fit well in an anime movie"
+description: "Article by Andrea Nepori Acclaimed designer Ora-ïto is working on the project for the new metro trains that will be installed in Marseille in 2024. The new…"
+description_auto: true
 locale: "fr"
+content_lang: "en"
 published_date: "17 juin 2020"
 Rubrique: "Presse"
 project_tag: "Studio"
